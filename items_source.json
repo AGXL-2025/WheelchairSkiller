@@ -1,0 +1,8964 @@
+{
+  "power_armor": {
+    "tank": [
+      {
+        "tl": 90,
+        "name": "Tangent Armorsuit v M-13",
+        "requirements": {
+          "STR": 90,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 2,
+          "M-C": 8
+        },
+        "negatives": {
+          "DEX": -2,
+          "H-C": -15
+        },
+        "armor": {
+          "FRC": 34,
+          "PRC": 34,
+          "ENR": 46
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Tangent Armorsuit v X-13",
+        "requirements": {
+          "STR": 90,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 2,
+          "H-C": 8
+        },
+        "negatives": {
+          "DEX": -2,
+          "ATL": -15
+        },
+        "armor": {
+          "FRC": 34,
+          "PRC": 34,
+          "ENR": 46
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Tangent Heavy Armorsuit v M-13a",
+        "requirements": {
+          "STR": 100,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 4,
+          "M-C": 12
+        },
+        "negatives": {
+          "DEX": -4,
+          "H-C": -20
+        },
+        "armor": {
+          "FRC": 39,
+          "PRC": 39,
+          "ENR": 51
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Tangent Heavy Armorsuit v X-13a",
+        "requirements": {
+          "STR": 100,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 4,
+          "H-C": 12
+        },
+        "negatives": {
+          "DEX": -4,
+          "ATL": -20
+        },
+        "armor": {
+          "FRC": 39,
+          "PRC": 39,
+          "ENR": 51
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Camo Powersuit v HC-3",
+        "requirements": {
+          "STR": 115,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "MOD": 9,
+          "STR": 6,
+          "H-C": 16
+        },
+        "negatives": {
+          "DEX": -6
+        },
+        "armor": {
+          "FRC": 44,
+          "PRC": 44,
+          "FIR": 56,
+          "POR": 38
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Camo Powersuit v MC-3",
+        "requirements": {
+          "STR": 115,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "MOD": 9,
+          "STR": 6,
+          "M-C": 16
+        },
+        "negatives": {
+          "DEX": -6
+        },
+        "armor": {
+          "FRC": 44,
+          "PRC": 44,
+          "FIR": 56,
+          "POR": 38
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Tangent Powersuit v M-256",
+        "requirements": {
+          "STR": 115,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 6,
+          "M-C": 16
+        },
+        "negatives": {
+          "DEX": -6,
+          "H-C": -25
+        },
+        "armor": {
+          "FRC": 44,
+          "PRC": 44,
+          "ENR": 56
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Tangent Powersuit v X-256",
+        "requirements": {
+          "STR": 115,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 6,
+          "H-C": 16
+        },
+        "negatives": {
+          "DEX": -6,
+          "ATL": -25
+        },
+        "armor": {
+          "FRC": 44,
+          "PRC": 44,
+          "ENR": 56
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Tangent Ultimate Powersuit v M-256a",
+        "requirements": {
+          "STR": 135,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 8,
+          "M-C": 20
+        },
+        "negatives": {
+          "DEX": -8,
+          "H-C": -30
+        },
+        "armor": {
+          "FRC": 49,
+          "PRC": 49,
+          "ENR": 61
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Tangent Ultimate Powersuit v X-256a",
+        "requirements": {
+          "STR": 135,
+          "class": "Tank"
+        },
+        "bonuses": {
+          "STR": 8,
+          "H-C": 20
+        },
+        "negatives": {
+          "DEX": -8,
+          "ATL": -30
+        },
+        "armor": {
+          "FRC": 49,
+          "PRC": 49,
+          "ENR": 61
+        }
+      }
+    ],
+    "spy": [
+      {
+        "tl": 80,
+        "name": "Assassinationsuit v S-11",
+        "requirements": {
+          "DEX": 90,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 2,
+          "R-C": 8
+        },
+        "negatives": {
+          "INT": -2,
+          "END": -15
+        },
+        "armor": {
+          "FRC": 17,
+          "PRC": 19,
+          "XRY": 97
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Infiltrationsuit v S-11",
+        "requirements": {
+          "DEX": 90,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 2,
+          "P-C": 8
+        },
+        "negatives": {
+          "INT": -2,
+          "END": -15
+        },
+        "armor": {
+          "FRC": 17,
+          "PRC": 19,
+          "XRY": 97
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Heavy Assassinationsuit v S-11a",
+        "requirements": {
+          "DEX": 100,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 4,
+          "R-C": 12
+        },
+        "negatives": {
+          "INT": -4,
+          "END": -20
+        },
+        "armor": {
+          "FRC": 20,
+          "PRC": 22,
+          "XRY": 109
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Heavy Infiltrationsuit v S-11a",
+        "requirements": {
+          "DEX": 100,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 4,
+          "P-C": 12
+        },
+        "negatives": {
+          "INT": -4,
+          "END": -20
+        },
+        "armor": {
+          "FRC": 20,
+          "PRC": 22,
+          "XRY": 109
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Advanced Assassinationsuit v S-256",
+        "requirements": {
+          "DEX": 115,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 6,
+          "R-C": 16
+        },
+        "negatives": {
+          "INT": -6,
+          "END": -25
+        },
+        "armor": {
+          "FRC": 23,
+          "PRC": 25,
+          "XRY": 121
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Advanced Infiltrationsuit v S-256",
+        "requirements": {
+          "DEX": 115,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 6,
+          "P-C": 16
+        },
+        "negatives": {
+          "INT": -6,
+          "END": -25
+        },
+        "armor": {
+          "FRC": 23,
+          "PRC": 25,
+          "XRY": 121
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Tangent Anti-Radiationsuit Prototype v 1X-D",
+        "requirements": {
+          "DEX": 115
+        },
+        "bonuses": {},
+        "negatives": {
+          "INT": -5,
+          "HCK": -50
+        },
+        "armor": {
+          "XRY": 200
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Ultimate Assassinationsuit v S-256a",
+        "requirements": {
+          "DEX": 135,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 8,
+          "R-C": 20
+        },
+        "negatives": {
+          "INT": -8,
+          "END": -30
+        },
+        "armor": {
+          "FRC": 26,
+          "PRC": 28,
+          "XRY": 133
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Ultimate Infiltrationsuit v S-256a",
+        "requirements": {
+          "DEX": 135,
+          "class": "Spy"
+        },
+        "bonuses": {
+          "DEX": 8,
+          "P-C": 20
+        },
+        "negatives": {
+          "INT": -8,
+          "END": -30
+        },
+        "armor": {
+          "FRC": 26,
+          "PRC": 28,
+          "XRY": 133
+        }
+      }
+    ],
+    "monk": [
+      {
+        "tl": 80,
+        "name": "Crahn Aggressive Power Cloak",
+        "requirements": {
+          "PSI": 90,
+          "APU": 110,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 2,
+          "APU": 8
+        },
+        "negatives": {
+          "AGL": -10,
+          "PPU": -15
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 45
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Crahn Passive Power Cloak",
+        "requirements": {
+          "PSI": 90,
+          "PPU": 110,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 2,
+          "PPU": 8
+        },
+        "negatives": {
+          "AGL": -10,
+          "APU": -15
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 45
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Blessed Crahn Aggressive Power Cloak",
+        "requirements": {
+          "PSI": 100,
+          "APU": 120,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 4,
+          "APU": 12
+        },
+        "negatives": {
+          "AGL": -15,
+          "PPU": -20
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 50
+        }
+      },
+      {
+        "tl": 100,
+        "name": "Blessed Crahn Passive Power Cloak",
+        "requirements": {
+          "PSI": 100,
+          "PPU": 120,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 4,
+          "PPU": 12
+        },
+        "negatives": {
+          "AGL": -15,
+          "APU": -20
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 50
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Spirit Crahn Aggressive Power Cloak",
+        "requirements": {
+          "PSI": 115,
+          "APU": 130,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 6,
+          "APU": 16
+        },
+        "negatives": {
+          "AGL": -20,
+          "PPU": -25
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 55
+        }
+      },
+      {
+        "tl": 115,
+        "name": "Spirit Crahn Passive Power Cloak",
+        "requirements": {
+          "PSI": 115,
+          "PPU": 130,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 6,
+          "PPU": 16
+        },
+        "negatives": {
+          "AGL": -20,
+          "APU": -25
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 55
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Holy Crahn Aggressive Power Cloak",
+        "requirements": {
+          "PSI": 135,
+          "APU": 140,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 8,
+          "APU": 20
+        },
+        "negatives": {
+          "AGL": -25,
+          "PPU": -30
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 60
+        }
+      },
+      {
+        "tl": 135,
+        "name": "Holy Crahn Passive Power Cloak",
+        "requirements": {
+          "PSI": 135,
+          "PPU": 140,
+          "class": "PSI Monk"
+        },
+        "bonuses": {
+          "PSI": 8,
+          "PPU": 20
+        },
+        "negatives": {
+          "AGL": -25,
+          "APU": -30
+        },
+        "armor": {
+          "FRC": 10,
+          "PRC": 10,
+          "ENR": 60
+        }
+      }
+    ],
+    "private_eye": [
+      {
+        "tl": 75,
+        "name": "Tangent Close Range Battlesuit V-10",
+        "requirements": {
+          "DEX": 75,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 2,
+          "P-C": 6
+        },
+        "negatives": {
+          "PSI": -1,
+          "MST": -2
+        },
+        "armor": {
+          "FRC": 24,
+          "PRC": 26,
+          "ENR": 18
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Tangent Distance Battlesuit V-10",
+        "requirements": {
+          "DEX": 75,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 2,
+          "R-C": 6
+        },
+        "negatives": {
+          "PSI": -1,
+          "MST": -2
+        },
+        "armor": {
+          "FRC": 24,
+          "PRC": 26,
+          "ENR": 18
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Tangent Close Range Battlesuit V-20",
+        "requirements": {
+          "DEX": 80,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 3,
+          "P-C": 8
+        },
+        "negatives": {
+          "PSI": -2,
+          "MST": -4
+        },
+        "armor": {
+          "FRC": 26,
+          "PRC": 29,
+          "ENR": 22
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Tangent Distance Battlesuit V-20",
+        "requirements": {
+          "DEX": 80,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 3,
+          "R-C": 8
+        },
+        "negatives": {
+          "PSI": -2,
+          "MST": -4
+        },
+        "armor": {
+          "FRC": 26,
+          "PRC": 29,
+          "ENR": 22
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Camo Close Range Battlesuit V-30",
+        "requirements": {
+          "DEX": 90,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "MOD": 3,
+          "DEX": 4,
+          "P-C": 10
+        },
+        "negatives": {
+          "PSI": -3
+        },
+        "armor": {
+          "FRC": 28,
+          "PRC": 32,
+          "FIR": 26,
+          "POR": 15
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Camo Distance Battlesuit V-30",
+        "requirements": {
+          "DEX": 90,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "MOD": 3,
+          "DEX": 4,
+          "R-C": 10
+        },
+        "negatives": {
+          "PSI": -3
+        },
+        "armor": {
+          "FRC": 28,
+          "PRC": 32,
+          "FIR": 26,
+          "POR": 15
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Tangent Close Range Battlesuit V-30",
+        "requirements": {
+          "DEX": 90,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 4,
+          "P-C": 10
+        },
+        "negatives": {
+          "PSI": -3,
+          "MST": -6
+        },
+        "armor": {
+          "FRC": 28,
+          "PRC": 32,
+          "ENR": 26
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Tangent Distance Battlesuit V-30",
+        "requirements": {
+          "DEX": 90,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 4,
+          "R-C": 10
+        },
+        "negatives": {
+          "PSI": -3,
+          "MST": -6
+        },
+        "armor": {
+          "FRC": 28,
+          "PRC": 32,
+          "ENR": 26
+        }
+      },
+      {
+        "tl": 105,
+        "name": "Tangent Close Range Battlesuit V-40",
+        "requirements": {
+          "DEX": 105,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 5,
+          "P-C": 12
+        },
+        "negatives": {
+          "PSI": -4,
+          "MST": -8
+        },
+        "armor": {
+          "FRC": 30,
+          "PRC": 35,
+          "ENR": 30
+        }
+      },
+      {
+        "tl": 105,
+        "name": "Tangent Distance Battlesuit V-40",
+        "requirements": {
+          "DEX": 105,
+          "class": "Private Eye"
+        },
+        "bonuses": {
+          "DEX": 5,
+          "R-C": 12
+        },
+        "negatives": {
+          "PSI": -4,
+          "MST": -8
+        },
+        "armor": {
+          "FRC": 30,
+          "PRC": 35,
+          "ENR": 30
+        }
+      }
+    ],
+    "other": [
+      {
+        "tl": 120,
+        "name": "NCPD - Powerarmor",
+        "requirements": {
+          "STR": 40,
+          "faction": "CityAdmin"
+        },
+        "bonuses": {},
+        "negatives": {},
+        "armor": {
+          "FRC": 45,
+          "PRC": 45,
+          "ENR": 30
+        }
+      }
+    ]
+  },
+  "armor_helmets": [
+    {
+      "tl": 6,
+      "name": "Crahn Shelter Helmet",
+      "requirements": {
+        "PSI": 6
+      },
+      "armor": {
+        "FRC": 2,
+        "PRC": 2,
+        "FIR": 1,
+        "ENR": 4
+      }
+    },
+    {
+      "tl": 21,
+      "name": "Battle-Helmet 1",
+      "requirements": {
+        "STR": 21
+      },
+      "armor": {
+        "FRC": 9,
+        "PRC": 14
+      }
+    },
+    {
+      "tl": 28,
+      "name": "Crahn Holy Shelter Helmet",
+      "requirements": {
+        "PSI": 28
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 6,
+        "FIR": 3,
+        "ENR": 15
+      }
+    },
+    {
+      "tl": 31,
+      "name": "Battle-Helmet 2",
+      "requirements": {
+        "STR": 31
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 20
+      }
+    },
+    {
+      "tl": 41,
+      "name": "Battle-Helmet 3",
+      "requirements": {
+        "STR": 41
+      },
+      "armor": {
+        "FRC": 19,
+        "PRC": 24
+      }
+    },
+    {
+      "tl": 49,
+      "name": "Duranit-Helmet 1",
+      "requirements": {
+        "STR": 49
+      },
+      "armor": {
+        "FRC": 20,
+        "PRC": 22,
+        "ENR": 9
+      }
+    },
+    {
+      "tl": 49,
+      "name": "Inquisition-Helmet 1",
+      "requirements": {
+        "STR": 49
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 13,
+        "FIR": 26
+      }
+    },
+    {
+      "tl": 52,
+      "name": "Crahn Spirit Helmet",
+      "requirements": {
+        "PSI": 52
+      },
+      "armor": {
+        "FRC": 11,
+        "PRC": 11,
+        "FIR": 5,
+        "ENR": 27
+      }
+    },
+    {
+      "tl": 57,
+      "name": "Duranit-Helmet 2",
+      "requirements": {
+        "STR": 57
+      },
+      "armor": {
+        "FRC": 22,
+        "PRC": 23,
+        "ENR": 14
+      }
+    },
+    {
+      "tl": 57,
+      "name": "Inquisition-Helmet 2",
+      "requirements": {
+        "STR": 57
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 14,
+        "FIR": 33
+      }
+    },
+    {
+      "tl": 65,
+      "name": "Duranit-Helmet 3",
+      "requirements": {
+        "STR": 65
+      },
+      "armor": {
+        "FRC": 23,
+        "PRC": 25,
+        "ENR": 19
+      }
+    },
+    {
+      "tl": 65,
+      "name": "Inquisition-Helmet 3",
+      "requirements": {
+        "STR": 65
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 14,
+        "FIR": 41
+      }
+    },
+    {
+      "tl": 70,
+      "name": "Duranium-Helmet 1",
+      "requirements": {
+        "STR": 70
+      },
+      "armor": {
+        "FRC": 28,
+        "PRC": 31,
+        "ENR": 13
+      }
+    },
+    {
+      "tl": 75,
+      "name": "Duranit-Helmet 4",
+      "requirements": {
+        "STR": 75
+      },
+      "armor": {
+        "FRC": 26,
+        "PRC": 27,
+        "ENR": 24
+      }
+    },
+    {
+      "tl": 75,
+      "name": "Inquisition-Helmet 4",
+      "requirements": {
+        "STR": 75
+      },
+      "armor": {
+        "FRC": 16,
+        "PRC": 18,
+        "FIR": 43
+      }
+    },
+    {
+      "tl": 78,
+      "name": "Crahn Holy Spirit Helmet",
+      "requirements": {
+        "PSI": 78
+      },
+      "armor": {
+        "FRC": 16,
+        "PRC": 16,
+        "FIR": 8,
+        "ENR": 40
+      }
+    },
+    {
+      "tl": 80,
+      "name": "Duranium-Helmet 2",
+      "requirements": {
+        "STR": 80
+      },
+      "armor": {
+        "FRC": 31,
+        "PRC": 32,
+        "ENR": 19
+      }
+    },
+    {
+      "tl": 85,
+      "name": "Duranium-Helmet 3",
+      "requirements": {
+        "STR": 85
+      },
+      "armor": {
+        "FRC": 30,
+        "PRC": 33,
+        "ENR": 24
+      }
+    },
+    {
+      "tl": 90,
+      "name": "Duranium-Helmet 4",
+      "requirements": {
+        "STR": 90
+      },
+      "armor": {
+        "FRC": 31,
+        "PRC": 32,
+        "ENR": 29
+      }
+    }
+  ],
+  "armor_vests": [
+    {
+      "tl": 4,
+      "name": "Crahn Shelter Vest",
+      "requirements": {
+        "PSI": 4
+      },
+      "armor": {
+        "FRC": 1,
+        "PRC": 2,
+        "ENR": 3
+      }
+    },
+    {
+      "tl": 4,
+      "name": "Kevlar-Armorvest 1",
+      "requirements": {
+        "STR": 4
+      },
+      "armor": {
+        "FRC": 2,
+        "PRC": 4
+      }
+    },
+    {
+      "tl": 4,
+      "name": "Leather Armorvest 1",
+      "requirements": {
+        "STR": 4
+      },
+      "armor": {
+        "FRC": 3,
+        "PRC": 1,
+        "FIR": 2
+      }
+    },
+    {
+      "tl": 12,
+      "name": "Kevlar-Armorvest 2",
+      "requirements": {
+        "STR": 12
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 8
+      }
+    },
+    {
+      "tl": 12,
+      "name": "Leather Armorvest 2",
+      "requirements": {
+        "STR": 12
+      },
+      "armor": {
+        "FRC": 5,
+        "PRC": 4,
+        "FIR": 5
+      }
+    },
+    {
+      "tl": 18,
+      "name": "Battle-Vest 1",
+      "requirements": {
+        "STR": 18
+      },
+      "armor": {
+        "FRC": 8,
+        "PRC": 12
+      }
+    },
+    {
+      "tl": 24,
+      "name": "Kevlar-Armorvest 3",
+      "requirements": {
+        "STR": 24
+      },
+      "armor": {
+        "FRC": 11,
+        "PRC": 15
+      }
+    },
+    {
+      "tl": 24,
+      "name": "Leather Armorvest 3",
+      "requirements": {
+        "STR": 24
+      },
+      "armor": {
+        "FRC": 10,
+        "PRC": 7,
+        "FIR": 9
+      }
+    },
+    {
+      "tl": 26,
+      "name": "Crahn Holy Shelter Vest",
+      "requirements": {
+        "PSI": 26
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 8,
+        "ENR": 14
+      }
+    },
+    {
+      "tl": 28,
+      "name": "Battle-Vest 2",
+      "requirements": {
+        "STR": 28
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 18
+      }
+    },
+    {
+      "tl": 38,
+      "name": "Battle-Vest 3",
+      "requirements": {
+        "STR": 38
+      },
+      "armor": {
+        "FRC": 18,
+        "PRC": 22
+      }
+    },
+    {
+      "tl": 46,
+      "name": "Duranit-Armorvest 1",
+      "requirements": {
+        "STR": 46
+      },
+      "armor": {
+        "FRC": 19,
+        "PRC": 21,
+        "ENR": 9
+      }
+    },
+    {
+      "tl": 46,
+      "name": "Inquisition-Armorvest 1",
+      "requirements": {
+        "STR": 46
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 12,
+        "FIR": 24
+      }
+    },
+    {
+      "tl": 50,
+      "name": "Crahn Spirit Vest",
+      "requirements": {
+        "PSI": 50
+      },
+      "armor": {
+        "FRC": 10,
+        "PRC": 16,
+        "ENR": 26
+      }
+    },
+    {
+      "tl": 54,
+      "name": "Duranit-Armorvest 2",
+      "requirements": {
+        "STR": 54
+      },
+      "armor": {
+        "FRC": 21,
+        "PRC": 22,
+        "ENR": 13
+      }
+    },
+    {
+      "tl": 54,
+      "name": "Inquisition-Armorvest 2",
+      "requirements": {
+        "STR": 54
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 13,
+        "FIR": 31
+      }
+    },
+    {
+      "tl": 62,
+      "name": "Duranit-Armorvest 3",
+      "requirements": {
+        "STR": 62
+      },
+      "armor": {
+        "FRC": 22,
+        "PRC": 24,
+        "ENR": 18
+      }
+    },
+    {
+      "tl": 62,
+      "name": "Inquisition-Armorvest 3",
+      "requirements": {
+        "STR": 62
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 13,
+        "FIR": 39
+      }
+    },
+    {
+      "tl": 67,
+      "name": "Duranium-Armorvest 1",
+      "requirements": {
+        "STR": 67
+      },
+      "armor": {
+        "FRC": 27,
+        "PRC": 30,
+        "ENR": 12
+      }
+    },
+    {
+      "tl": 72,
+      "name": "Duranit-Armorvest 4",
+      "requirements": {
+        "STR": 72
+      },
+      "armor": {
+        "FRC": 25,
+        "PRC": 26,
+        "ENR": 23
+      }
+    },
+    {
+      "tl": 72,
+      "name": "Inquisition-Armorvest 4",
+      "requirements": {
+        "STR": 72
+      },
+      "armor": {
+        "FRC": 15,
+        "PRC": 18,
+        "FIR": 41
+      }
+    },
+    {
+      "tl": 76,
+      "name": "Crahn Holy Spirit Vest",
+      "requirements": {
+        "PSI": 76
+      },
+      "armor": {
+        "FRC": 16,
+        "PRC": 23,
+        "ENR": 39
+      }
+    },
+    {
+      "tl": 77,
+      "name": "Duranium-Armorvest 2",
+      "requirements": {
+        "STR": 77
+      },
+      "armor": {
+        "FRC": 29,
+        "PRC": 31,
+        "ENR": 18
+      }
+    },
+    {
+      "tl": 80,
+      "name": "Titan Armor",
+      "requirements": {
+        "STR": 55
+      },
+      "armor": {
+        "FRC": 8,
+        "PRC": 33,
+        "FIR": 41
+      },
+      "notes": "El Farid drop"
+    },
+    {
+      "tl": 82,
+      "name": "Duranium-Armorvest 3",
+      "requirements": {
+        "STR": 82
+      },
+      "armor": {
+        "FRC": 29,
+        "PRC": 32,
+        "ENR": 23
+      }
+    },
+    {
+      "tl": 87,
+      "name": "Duranium-Armorvest 4",
+      "requirements": {
+        "STR": 87
+      },
+      "armor": {
+        "FRC": 30,
+        "PRC": 31,
+        "ENR": 28
+      }
+    },
+    {
+      "tl": 90,
+      "name": "Viper King Armor",
+      "requirements": {
+        "STR": 60
+      },
+      "armor": {
+        "FRC": 18,
+        "PRC": 37,
+        "POR": 37
+      },
+      "notes": "Graves drop"
+    }
+  ],
+  "armor_belts": [
+    {
+      "tl": 2,
+      "name": "Light Energyfield Belt",
+      "requirements": {
+        "INT": 2
+      },
+      "armor": {
+        "PRC": 1,
+        "FIR": 1,
+        "ENR": 1,
+        "XRY": 1
+      }
+    },
+    {
+      "tl": 12,
+      "name": "Crahn Shelter Belt",
+      "requirements": {
+        "PSI": 12
+      },
+      "armor": {
+        "FRC": 1,
+        "PRC": 1,
+        "FIR": 3,
+        "ENR": 6,
+        "XRY": 3
+      }
+    },
+    {
+      "tl": 14,
+      "name": "Medium Energyfield Belt",
+      "requirements": {
+        "INT": 14
+      },
+      "armor": {
+        "PRC": 3,
+        "FIR": 3,
+        "ENR": 5,
+        "XRY": 5
+      }
+    },
+    {
+      "tl": 25,
+      "name": "Heavy Energyfield Belt",
+      "requirements": {
+        "INT": 25
+      },
+      "armor": {
+        "PRC": 5,
+        "FIR": 3,
+        "ENR": 11,
+        "XRY": 7
+      }
+    },
+    {
+      "tl": 33,
+      "name": "Light Fire Protection Belt",
+      "requirements": {
+        "INT": 33
+      },
+      "armor": {
+        "FRC": 11,
+        "FIR": 25
+      }
+    },
+    {
+      "tl": 34,
+      "name": "Crahn Holy Shelter Belt",
+      "requirements": {
+        "PSI": 34
+      },
+      "armor": {
+        "FRC": 4,
+        "PRC": 4,
+        "FIR": 7,
+        "ENR": 14,
+        "XRY": 7
+      }
+    },
+    {
+      "tl": 36,
+      "name": "Light Deflector Belt",
+      "requirements": {
+        "INT": 36
+      },
+      "armor": {
+        "FRC": 19,
+        "PRC": 9,
+        "ENR": 4,
+        "XRY": 5
+      }
+    },
+    {
+      "tl": 36,
+      "name": "Light Energy Protection Belt",
+      "requirements": {
+        "INT": 36
+      },
+      "armor": {
+        "FRC": 11,
+        "ENR": 27
+      }
+    },
+    {
+      "tl": 39,
+      "name": "Light Poison Protection Belt",
+      "requirements": {
+        "INT": 39
+      },
+      "armor": {
+        "FRC": 12,
+        "POR": 29
+      }
+    },
+    {
+      "tl": 51,
+      "name": "Medium Deflector Belt",
+      "requirements": {
+        "INT": 51
+      },
+      "armor": {
+        "FRC": 23,
+        "PRC": 10,
+        "ENR": 10,
+        "XRY": 9
+      }
+    },
+    {
+      "tl": 58,
+      "name": "Crahn Spirit Belt",
+      "requirements": {
+        "PSI": 58
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 6,
+        "FIR": 12,
+        "ENR": 24,
+        "XRY": 12
+      }
+    },
+    {
+      "tl": 63,
+      "name": "Medium Fire Protection Belt",
+      "requirements": {
+        "INT": 63
+      },
+      "armor": {
+        "FRC": 20,
+        "FIR": 46
+      }
+    },
+    {
+      "tl": 63,
+      "name": "Medium Poison Protection Belt",
+      "requirements": {
+        "INT": 63
+      },
+      "armor": {
+        "FRC": 20,
+        "POR": 46
+      }
+    },
+    {
+      "tl": 66,
+      "name": "Heavy Deflector Belt",
+      "requirements": {
+        "INT": 66
+      },
+      "armor": {
+        "FRC": 25,
+        "PRC": 17,
+        "ENR": 16,
+        "XRY": 10
+      }
+    },
+    {
+      "tl": 66,
+      "name": "Medium Energy Protection Belt",
+      "requirements": {
+        "INT": 66
+      },
+      "armor": {
+        "FRC": 20,
+        "ENR": 48
+      }
+    },
+    {
+      "tl": 84,
+      "name": "Crahn Holy Spirit Belt",
+      "requirements": {
+        "PSI": 84
+      },
+      "armor": {
+        "FRC": 9,
+        "PRC": 9,
+        "FIR": 17,
+        "ENR": 34,
+        "XRY": 17
+      }
+    },
+    {
+      "tl": 95,
+      "name": "Heavy Fire Protection Belt",
+      "requirements": {
+        "INT": 95
+      },
+      "armor": {
+        "FRC": 29,
+        "FIR": 68
+      }
+    },
+    {
+      "tl": 98,
+      "name": "Heavy Energy Protection Belt",
+      "requirements": {
+        "INT": 98
+      },
+      "armor": {
+        "FRC": 30,
+        "ENR": 70
+      }
+    },
+    {
+      "tl": 99,
+      "name": "Heavy Poison Protection Belt",
+      "requirements": {
+        "INT": 99
+      },
+      "armor": {
+        "FRC": 30,
+        "POR": 71
+      }
+    }
+  ],
+  "armor_pants": [
+    {
+      "tl": 8,
+      "name": "Crahn Shelter Pants",
+      "requirements": {
+        "PSI": 8
+      },
+      "armor": {
+        "FRC": 2,
+        "PRC": 2,
+        "FIR": 2,
+        "ENR": 3,
+        "XRY": 1
+      }
+    },
+    {
+      "tl": 20,
+      "name": "Battle-Trousers 1",
+      "requirements": {
+        "STR": 20
+      },
+      "armor": {
+        "FRC": 8,
+        "PRC": 14
+      }
+    },
+    {
+      "tl": 30,
+      "name": "Battle-Trousers 2",
+      "requirements": {
+        "STR": 30
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 19
+      }
+    },
+    {
+      "tl": 30,
+      "name": "Crahn Holy Shelter Pants",
+      "requirements": {
+        "PSI": 30
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 6,
+        "FIR": 6,
+        "ENR": 10,
+        "XRY": 3
+      }
+    },
+    {
+      "tl": 40,
+      "name": "Battle-Trousers 3",
+      "requirements": {
+        "STR": 40
+      },
+      "armor": {
+        "FRC": 19,
+        "PRC": 23
+      }
+    },
+    {
+      "tl": 48,
+      "name": "Duranit-Trousers 1",
+      "requirements": {
+        "STR": 48
+      },
+      "armor": {
+        "FRC": 20,
+        "PRC": 21,
+        "ENR": 9
+      }
+    },
+    {
+      "tl": 48,
+      "name": "Inquisition-Trousers 1",
+      "requirements": {
+        "STR": 48
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 13,
+        "FIR": 25
+      }
+    },
+    {
+      "tl": 54,
+      "name": "Crahn Spirit Pants",
+      "requirements": {
+        "PSI": 54
+      },
+      "armor": {
+        "FRC": 11,
+        "PRC": 11,
+        "FIR": 11,
+        "ENR": 17,
+        "XRY": 6
+      }
+    },
+    {
+      "tl": 56,
+      "name": "Duranit-Trousers 2",
+      "requirements": {
+        "STR": 56
+      },
+      "armor": {
+        "FRC": 22,
+        "PRC": 23,
+        "ENR": 13
+      }
+    },
+    {
+      "tl": 56,
+      "name": "Inquisition-Trousers 2",
+      "requirements": {
+        "STR": 56
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 14,
+        "FIR": 32
+      }
+    },
+    {
+      "tl": 64,
+      "name": "Duranit-Trousers 3",
+      "requirements": {
+        "STR": 64
+      },
+      "armor": {
+        "FRC": 23,
+        "PRC": 25,
+        "ENR": 18
+      }
+    },
+    {
+      "tl": 64,
+      "name": "Inquisition-Trousers 3",
+      "requirements": {
+        "STR": 64
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 13,
+        "FIR": 40
+      }
+    },
+    {
+      "tl": 69,
+      "name": "Duranium-Trousers 1",
+      "requirements": {
+        "STR": 69
+      },
+      "armor": {
+        "FRC": 28,
+        "PRC": 30,
+        "ENR": 13
+      }
+    },
+    {
+      "tl": 74,
+      "name": "Duranit-Trousers 4",
+      "requirements": {
+        "STR": 74
+      },
+      "armor": {
+        "FRC": 26,
+        "PRC": 27,
+        "ENR": 24
+      }
+    },
+    {
+      "tl": 74,
+      "name": "Inquisition-Trousers 4",
+      "requirements": {
+        "STR": 74
+      },
+      "armor": {
+        "FRC": 16,
+        "PRC": 18,
+        "FIR": 42
+      }
+    },
+    {
+      "tl": 79,
+      "name": "Duranium-Trousers 2",
+      "requirements": {
+        "STR": 79
+      },
+      "armor": {
+        "FRC": 30,
+        "PRC": 32,
+        "ENR": 19
+      }
+    },
+    {
+      "tl": 80,
+      "name": "Crahn Holy Spirit Pants",
+      "requirements": {
+        "PSI": 80
+      },
+      "armor": {
+        "FRC": 16,
+        "PRC": 16,
+        "FIR": 16,
+        "ENR": 25,
+        "XRY": 8
+      }
+    },
+    {
+      "tl": 84,
+      "name": "Duranium-Trousers 3",
+      "requirements": {
+        "STR": 84
+      },
+      "armor": {
+        "FRC": 30,
+        "PRC": 32,
+        "ENR": 24
+      }
+    },
+    {
+      "tl": 89,
+      "name": "Duranium-Trousers 4",
+      "requirements": {
+        "STR": 89
+      },
+      "armor": {
+        "FRC": 31,
+        "PRC": 32,
+        "ENR": 28
+      }
+    }
+  ],
+  "armor_boots": [
+    {
+      "tl": 3,
+      "name": "Light-Kevlar Boots",
+      "requirements": {
+        "STR": 3
+      },
+      "armor": {
+        "FRC": 2,
+        "PRC": 3
+      }
+    },
+    {
+      "tl": 10,
+      "name": "Crahn Shelter Boots",
+      "requirements": {
+        "PSI": 10
+      },
+      "armor": {
+        "FRC": 1,
+        "PRC": 1,
+        "FIR": 2,
+        "ENR": 5,
+        "XRY": 2
+      }
+    },
+    {
+      "tl": 11,
+      "name": "Medium-Kevlar Boots",
+      "requirements": {
+        "STR": 11
+      },
+      "armor": {
+        "FRC": 5,
+        "PRC": 8
+      }
+    },
+    {
+      "tl": 17,
+      "name": "Light-Battle Boots",
+      "requirements": {
+        "STR": 17
+      },
+      "armor": {
+        "FRC": 7,
+        "PRC": 12
+      }
+    },
+    {
+      "tl": 23,
+      "name": "Heavy-Kevlar Boots",
+      "requirements": {
+        "STR": 23
+      },
+      "armor": {
+        "FRC": 11,
+        "PRC": 14
+      }
+    },
+    {
+      "tl": 27,
+      "name": "Medium-Battle Boots",
+      "requirements": {
+        "STR": 27
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 16
+      }
+    },
+    {
+      "tl": 32,
+      "name": "Crahn Holy Shelter Boots",
+      "requirements": {
+        "PSI": 32
+      },
+      "armor": {
+        "FRC": 3,
+        "PRC": 3,
+        "FIR": 7,
+        "ENR": 14,
+        "XRY": 7
+      }
+    },
+    {
+      "tl": 37,
+      "name": "Heavy-Battle Boots",
+      "requirements": {
+        "STR": 37
+      },
+      "armor": {
+        "FRC": 18,
+        "PRC": 21
+      }
+    },
+    {
+      "tl": 45,
+      "name": "Light-Inquisition Boots",
+      "requirements": {
+        "STR": 45
+      },
+      "armor": {
+        "FRC": 12,
+        "PRC": 12,
+        "FIR": 22
+      }
+    },
+    {
+      "tl": 53,
+      "name": "Medium-Inquisition Boots",
+      "requirements": {
+        "STR": 53
+      },
+      "armor": {
+        "FRC": 13,
+        "PRC": 15,
+        "FIR": 27
+      }
+    },
+    {
+      "tl": 56,
+      "name": "Crahn Spirit Boots",
+      "requirements": {
+        "PSI": 56
+      },
+      "armor": {
+        "FRC": 6,
+        "PRC": 6,
+        "FIR": 12,
+        "ENR": 23,
+        "XRY": 12
+      }
+    },
+    {
+      "tl": 59,
+      "name": "Light-Duranium Boots",
+      "requirements": {
+        "STR": 59
+      },
+      "armor": {
+        "FRC": 19,
+        "PRC": 19,
+        "ENR": 23
+      }
+    },
+    {
+      "tl": 61,
+      "name": "Heavy-Inquisition Boots",
+      "requirements": {
+        "STR": 61
+      },
+      "armor": {
+        "FRC": 14,
+        "PRC": 17,
+        "FIR": 32
+      }
+    },
+    {
+      "tl": 67,
+      "name": "Medium-Duranium Boots",
+      "requirements": {
+        "STR": 67
+      },
+      "armor": {
+        "FRC": 20,
+        "PRC": 23,
+        "ENR": 26
+      }
+    },
+    {
+      "tl": 78,
+      "name": "Heavy-Duranium Boots",
+      "requirements": {
+        "STR": 78
+      },
+      "armor": {
+        "FRC": 23,
+        "PRC": 28,
+        "ENR": 30
+      }
+    },
+    {
+      "tl": 82,
+      "name": "Crahn Holy Spirit Boots",
+      "requirements": {
+        "PSI": 82
+      },
+      "armor": {
+        "FRC": 8,
+        "PRC": 8,
+        "FIR": 17,
+        "ENR": 34,
+        "XRY": 17
+      }
+    }
+  ],
+  "vehicles": [
+    {
+      "tl": 98,
+      "name": "NEXT Rhino4x4 Chaincraft V.2",
+      "driver_requirements": {
+        "INT": 30,
+        "VHC": 62
+      },
+      "gunner_requirements": {
+        "STR": 80,
+        "H-C": 105,
+        "T-C": 75
+      },
+      "passengers": 2
+    },
+    {
+      "tl": 83,
+      "name": "NEXT HH4x4 Chaincraft V.1",
+      "driver_requirements": {
+        "INT": 15,
+        "VHC": 37
+      },
+      "gunner_requirements": {
+        "STR": 55,
+        "H-C": 87
+      },
+      "passengers": 1
+    },
+    {
+      "tl": 59,
+      "name": "NEXT ER Chaincraft V.1",
+      "driver_requirements": {
+        "INT": 5,
+        "VHC": 12
+      },
+      "gunner_requirements": null,
+      "passengers": 6
+    },
+    {
+      "tl": 67,
+      "name": "NEXT ER Hovertec V.1",
+      "driver_requirements": {
+        "INT": 10,
+        "VHC": 25
+      },
+      "gunner_requirements": null,
+      "passengers": 7
+    },
+    {
+      "tl": 76,
+      "name": "NEXT HH Wheeler V.2",
+      "driver_requirements": {
+        "INT": 15,
+        "VHC": 37
+      },
+      "gunner_requirements": null,
+      "passengers": 5
+    },
+    {
+      "tl": 56,
+      "name": "NEXT ER Wheeler Speedbike V.1",
+      "driver_requirements": {
+        "INT": 7,
+        "VHC": 17
+      },
+      "gunner_requirements": null,
+      "passengers": 8
+    },
+    {
+      "tl": 87,
+      "name": "NEXT AT Troop Carrier",
+      "driver_requirements": {
+        "INT": 30,
+        "VHC": 62
+      },
+      "gunner_requirements": {
+        "STR": 55,
+        "H-C": 87
+      },
+      "passengers": 6
+    },
+    {
+      "tl": 71,
+      "name": "NEXT ER Combat Hovertec",
+      "driver_requirements": {
+        "INT": 20,
+        "VHC": 50
+      },
+      "gunner_requirements": null,
+      "passengers": 5
+    },
+    {
+      "tl": 53,
+      "name": "NEXT ER Combat Chaincraft",
+      "driver_requirements": {
+        "INT": 15,
+        "VHC": 37
+      },
+      "gunner_requirements": null,
+      "passengers": 7
+    },
+    {
+      "tl": 76,
+      "name": "NEXT HH Combat Wheeler",
+      "driver_requirements": {
+        "INT": 15,
+        "VHC": 37
+      },
+      "gunner_requirements": {
+        "STR": 24,
+        "H-C": 55
+      },
+      "passengers": 8
+    },
+    {
+      "tl": 86,
+      "name": "NEXT Scorpion Trike",
+      "driver_requirements": {
+        "INT": 45,
+        "VHC": 79
+      },
+      "gunner_requirements": {
+        "STR": 14,
+        "H-C": 35
+      },
+      "passengers": 9
+    },
+    {
+      "tl": 94,
+      "name": "NEXT Heavy Assault Scorpion Trike",
+      "driver_requirements": {
+        "INT": 45,
+        "VHC": 79
+      },
+      "gunner_requirements": {
+        "STR": 14,
+        "H-C": 35
+      },
+      "passengers": 6
+    },
+    {
+      "tl": 60,
+      "name": "NEXT ER Assaultbike",
+      "driver_requirements": {
+        "INT": 25,
+        "VHC": 56
+      },
+      "gunner_requirements": null,
+      "passengers": 8
+    },
+    {
+      "tl": 83,
+      "name": "NEXT Reveler-Chaincraft V.2.5",
+      "driver_requirements": {
+        "INT": 15,
+        "VHC": 37
+      },
+      "gunner_requirements": {
+        "STR": 55,
+        "H-C": 87
+      },
+      "passengers": 1
+    }
+  ],
+  "drugs": {
+    "tier_1_and_2": [
+      {
+        "tl": 10,
+        "name": "Antidote",
+        "duration_sec": 8,
+        "modifiers": {
+          "effect": "Anti Poison"
+        }
+      },
+      {
+        "tl": 15,
+        "name": "Damage Blocker",
+        "duration_sec": 8,
+        "modifiers": {
+          "effect": "Anti Damage Enhancer"
+        }
+      },
+      {
+        "tl": 15,
+        "name": "Stealthbreaker",
+        "duration_sec": 8,
+        "modifiers": {
+          "effect": "Anti Stealth"
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Antishock Fluid",
+        "duration_sec": 8,
+        "modifiers": {
+          "effect": "Anti Stun"
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Energyresist Potion",
+        "duration_sec": 180,
+        "modifiers": {
+          "ENR": 25
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Fireresist Potion",
+        "duration_sec": 180,
+        "modifiers": {
+          "FIR": 25
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Poisonresist Potion",
+        "duration_sec": 180,
+        "modifiers": {
+          "POR": 25
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Xrayresist Potion",
+        "duration_sec": 180,
+        "modifiers": {
+          "XRR": 25
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Destrosol",
+        "duration_sec": 180,
+        "modifiers": {
+          "INT": 3
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Havenin",
+        "duration_sec": 180,
+        "modifiers": {
+          "PSI": 3
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Paratemol",
+        "duration_sec": 180,
+        "modifiers": {
+          "CON": 4
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Serumderibat",
+        "duration_sec": 180,
+        "modifiers": {
+          "DEX": 3
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Thyronol",
+        "duration_sec": 180,
+        "modifiers": {
+          "STR": 3
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Trisolin",
+        "duration_sec": 180,
+        "modifiers": {
+          "M-C": 10
+        }
+      },
+      {
+        "tl": 12,
+        "name": "Ferinerol",
+        "duration_sec": 180,
+        "modifiers": {
+          "XRR": 5,
+          "POR": 6
+        }
+      },
+      {
+        "tl": 12,
+        "name": "Hemoserol",
+        "duration_sec": 180,
+        "modifiers": {
+          "HLT": 10
+        }
+      },
+      {
+        "tl": 12,
+        "name": "Pentaserin",
+        "duration_sec": 180,
+        "modifiers": {
+          "FOR": 15
+        }
+      },
+      {
+        "tl": 12,
+        "name": "Thiosofanol",
+        "duration_sec": 180,
+        "modifiers": {
+          "WEP": 10
+        }
+      },
+      {
+        "tl": 13,
+        "name": "Gemilirimol",
+        "duration_sec": 180,
+        "modifiers": {
+          "END": 15
+        }
+      },
+      {
+        "tl": 14,
+        "name": "Epantenarol",
+        "duration_sec": 180,
+        "modifiers": {
+          "ATL": 10
+        }
+      },
+      {
+        "tl": 15,
+        "name": "Terisamol",
+        "duration_sec": 180,
+        "modifiers": {
+          "TRA": 10
+        }
+      },
+      {
+        "tl": 16,
+        "name": "Demerisol",
+        "duration_sec": 180,
+        "modifiers": {
+          "PSU": 15
+        }
+      },
+      {
+        "tl": 16,
+        "name": "Etharudol",
+        "duration_sec": 180,
+        "modifiers": {
+          "AGL": 10
+        }
+      }
+    ],
+    "tier_3": [
+      {
+        "tl": 20,
+        "name": "Advanced Antidote",
+        "duration_sec": 4,
+        "modifiers": {
+          "effect": "Anti Poison"
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Destrosol forte",
+        "duration_sec": 300,
+        "modifiers": {
+          "INT": 4,
+          "WEP": 12,
+          "WPW": 12
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Dolinskin",
+        "duration_sec": 300,
+        "modifiers": {
+          "PSI": 4,
+          "PSU": 12,
+          "HCK": 12,
+          "WEP": -10
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Paratemol forte",
+        "duration_sec": 300,
+        "modifiers": {
+          "CON": 4,
+          "HLT": 10,
+          "END": 14,
+          "VHC": -20
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Whiteflash",
+        "duration_sec": 300,
+        "modifiers": {
+          "DEX": 4,
+          "AGL": 13,
+          "ATL": 11,
+          "M-C": -20
+        }
+      },
+      {
+        "tl": 20,
+        "name": "X-strong",
+        "duration_sec": 300,
+        "modifiers": {
+          "STR": 4,
+          "M-C": 20,
+          "FOR": 20,
+          "VHC": -20
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Advanced Antishock Fluid",
+        "duration_sec": 4,
+        "modifiers": {
+          "effect": "Anti Stun"
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Advanced Damage Blocker",
+        "duration_sec": 4,
+        "modifiers": {
+          "effect": "Anti Damage Enhancer"
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Advanced Stealthbreaker",
+        "duration_sec": 4,
+        "modifiers": {
+          "effect": "Anti Stealth"
+        }
+      }
+    ],
+    "tier_4": [
+      {
+        "tl": 25,
+        "name": "Beast",
+        "duration_sec": 600,
+        "modifiers": {
+          "STR": 5,
+          "H-C": 25,
+          "AGL": 25,
+          "HLT": -10
+        },
+        "notes": "Outlawed, sold near Black Dragon Secret HQ"
+      },
+      {
+        "tl": 25,
+        "name": "Blue Fairy",
+        "duration_sec": 600,
+        "modifiers": {
+          "INT": 5,
+          "WEP": 18,
+          "WPW": 15,
+          "ATL": -10
+        },
+        "notes": "Outlawed, sold near Black Dragon Secret HQ"
+      },
+      {
+        "tl": 25,
+        "name": "Nightspider",
+        "duration_sec": 600,
+        "modifiers": {
+          "PSI": 5,
+          "PSU": 20,
+          "IMP": 16,
+          "FOR": -15
+        },
+        "notes": "Outlawed, sold near Black Dragon Secret HQ"
+      },
+      {
+        "tl": 25,
+        "name": "Redflash",
+        "duration_sec": 600,
+        "modifiers": {
+          "DEX": 5,
+          "AGL": 22,
+          "ATL": 17,
+          "PSU": -10
+        },
+        "notes": "Outlawed, sold near Black Dragon Secret HQ"
+      },
+      {
+        "tl": 30,
+        "name": "Concentrated Antidote",
+        "duration_sec": 2,
+        "modifiers": {
+          "effect": "Anti Poison"
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Concentrated Antishock Fluid",
+        "duration_sec": 2,
+        "modifiers": {
+          "effect": "Anti Stun"
+        }
+      },
+      {
+        "tl": 45,
+        "name": "Concentrated Damage Blocker",
+        "duration_sec": 2,
+        "modifiers": {
+          "effect": "Anti Damage Enhancer"
+        }
+      },
+      {
+        "tl": 45,
+        "name": "Concentrated Stealthbreaker",
+        "duration_sec": 2,
+        "modifiers": {
+          "effect": "Anti Stealth"
+        }
+      }
+    ],
+    "mob_drops": [
+      {
+        "tl": 10,
+        "name": "Kri'nakh Mushroom",
+        "duration_sec": 600,
+        "modifiers": {
+          "INT": 10,
+          "PSI": 5
+        },
+        "source": "Swamp Caves"
+      },
+      {
+        "tl": 10,
+        "name": "Kri'nakh Nightshade",
+        "duration_sec": 600,
+        "modifiers": {
+          "STR": 10,
+          "M-C": 40,
+          "AGL": 25,
+          "HLT": -15
+        },
+        "source": "Swamp Caves"
+      }
+    ],
+    "other": [
+      {
+        "tl": 35,
+        "name": "Crescent Tabs",
+        "duration_sec": 600,
+        "modifiers": {
+          "INT": 13,
+          "PSI": 7
+        },
+        "notes": "GM Spawn Only"
+      },
+      {
+        "tl": 35,
+        "name": "Tiger Blood",
+        "duration_sec": 600,
+        "modifiers": {
+          "STR": 7,
+          "AGL": 30,
+          "M-C": 30
+        },
+        "notes": "GM Spawn Only"
+      }
+    ]
+  },
+  "tools": {
+    "stealth_tools": [
+      {
+        "tl": 80,
+        "name": "Stealth activator",
+        "requirements": {
+          "class": "Spy",
+          "INT": 65,
+          "T-C": 80
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Stealth activator II",
+        "requirements": {
+          "class": "Spy",
+          "INT": 75,
+          "T-C": 90
+        }
+      },
+      {
+        "tl": 110,
+        "name": "Stealth activator III",
+        "requirements": {
+          "class": "Spy",
+          "INT": 85,
+          "T-C": 95
+        }
+      },
+      {
+        "tl": 115,
+        "name": "OBLITERATOR",
+        "requirements": {
+          "class": "Spy",
+          "INT": 95,
+          "T-C": 100
+        }
+      }
+    ],
+    "construction_tools": [
+      {
+        "tl": 36,
+        "name": "Cryton CD-TL30 Construction Device"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton CD-TL55 Construction Device"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton CD-TL75 Construction Device"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton CD-TL90 Construction Device"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton CD-TL100 Construction Device"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton CD-TL150 Construction Device"
+      }
+    ],
+    "hack_tools": [
+      {
+        "tl": 30,
+        "name": "Cryton HT-TL30 Hacktool"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton HT-TL55 Hacktool"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton HT-TL75 Hacktool"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton HT-TL90 Hacktool"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton HT-TL100 Hacktool"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton HT-TL150 Hacktool"
+      }
+    ],
+    "implant_tools_self": [
+      {
+        "tl": 30,
+        "name": "BioTech IT-TL30 Personal Implant Tool"
+      },
+      {
+        "tl": 55,
+        "name": "BioTech IT-TL55 Personal Implant Tool"
+      },
+      {
+        "tl": 75,
+        "name": "BioTech IT-TL75 Personal Implant Tool"
+      },
+      {
+        "tl": 90,
+        "name": "BioTech IT-TL90 Personal Implant Tool"
+      },
+      {
+        "tl": 100,
+        "name": "BioTech IT-TL100 Personal Implant Tool"
+      },
+      {
+        "tl": 150,
+        "name": "BioTech IT-TL150 Personal Implant Tool"
+      }
+    ],
+    "implant_tools_remote": [
+      {
+        "tl": 30,
+        "name": "BioTech RIT-TL30 Remote Implant Tool"
+      },
+      {
+        "tl": 55,
+        "name": "BioTech RIT-TL55 Remote Implant Tool"
+      },
+      {
+        "tl": 75,
+        "name": "BioTech RIT-TL75 Remote Implant Tool"
+      },
+      {
+        "tl": 90,
+        "name": "BioTech RIT-TL90 Remote Implant Tool"
+      },
+      {
+        "tl": 100,
+        "name": "BioTech RIT-TL100 Remote Implant Tool"
+      },
+      {
+        "tl": 150,
+        "name": "BioTech RIT-TL150 Remote Implant Tool"
+      }
+    ],
+    "recycle_devices": [
+      {
+        "tl": 30,
+        "name": "Cryton RD-TL30 Recycling Device"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton RD-TL55 Recycling Device"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton RD-TL75 Recycling Device"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton RD-TL90 Recycling Device"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton RD-TL100 Recycling Device"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton RD-TL150 Recycling Device"
+      }
+    ],
+    "repair_tools": [
+      {
+        "tl": 80,
+        "name": "Cryton RRP-S52 Remote Repair Tool"
+      },
+      {
+        "tl": 30,
+        "name": "Cryton RP-TL30 Repair Tool"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton RP-TL55 Repair Tool"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton RP-TL75 Repair Tool"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton RP-TL90 Repair Tool"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton RP-TL100 Repair Tool"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton RP-TL150 Repair Tool"
+      }
+    ],
+    "research_tools": [
+      {
+        "tl": 30,
+        "name": "Cryton RT-TL30 Research Tool"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton RT-TL55 Research Tool"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton RT-TL75 Research Tool"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton RT-TL90 Research Tool"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton RT-TL100 Research Tool"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton RT-TL150 Research Tool"
+      }
+    ],
+    "salvage_devices": [
+      {
+        "tl": 30,
+        "name": "Cryton SD-TL30 Salvage Device"
+      },
+      {
+        "tl": 55,
+        "name": "Cryton SD-TL55 Salvage Device"
+      },
+      {
+        "tl": 75,
+        "name": "Cryton SD-TL75 Salvage Device"
+      },
+      {
+        "tl": 90,
+        "name": "Cryton SD-TL90 Salvage Device"
+      },
+      {
+        "tl": 100,
+        "name": "Cryton SD-TL100 Salvage Device"
+      },
+      {
+        "tl": 150,
+        "name": "Cryton SD-TL150 Salvage Device"
+      }
+    ]
+  },
+  "melee_weapons": {
+    "low_tech": [
+      {
+        "tl": 2,
+        "name": "Stiletto",
+        "requirements": {
+          "STR": 13
+        }
+      },
+      {
+        "tl": 2,
+        "name": "Special Alloy Knife",
+        "requirements": {
+          "STR": 15
+        }
+      },
+      {
+        "tl": 2,
+        "name": "Knuckles",
+        "requirements": {
+          "STR": 11
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crummy Baseball Bat",
+        "requirements": {
+          "STR": 13,
+          "M-C": 32
+        }
+      },
+      {
+        "tl": 17,
+        "name": "Rusty Double-Edged Sword",
+        "requirements": {
+          "STR": 17,
+          "M-C": 42
+        }
+      },
+      {
+        "tl": 21,
+        "name": "Junkknife",
+        "requirements": {
+          "STR": 21,
+          "M-C": 51
+        }
+      },
+      {
+        "tl": 24,
+        "name": "Brassknuckles",
+        "requirements": {
+          "STR": 24,
+          "M-C": 55
+        }
+      },
+      {
+        "tl": 33,
+        "name": "Self-Constructed Claw",
+        "requirements": {
+          "STR": 33,
+          "M-C": 66
+        }
+      },
+      {
+        "tl": 41,
+        "name": "Combatknife",
+        "requirements": {
+          "STR": 41,
+          "M-C": 75
+        }
+      },
+      {
+        "tl": 44,
+        "name": "Crummy Baseball Bat",
+        "requirements": {
+          "STR": 44,
+          "M-C": 78
+        }
+      },
+      {
+        "tl": 49,
+        "name": "Claw",
+        "requirements": {
+          "STR": 49,
+          "M-C": 82
+        }
+      },
+      {
+        "tl": 57,
+        "name": "Double-Edged Sword",
+        "requirements": {
+          "STR": 57,
+          "M-C": 89
+        }
+      },
+      {
+        "tl": 65,
+        "name": "Face Scratcher' Claw",
+        "requirements": {
+          "STR": 65,
+          "M-C": 95
+        }
+      },
+      {
+        "tl": 76,
+        "name": "Special Forces Combat Knife",
+        "requirements": {
+          "STR": 76,
+          "M-C": 103
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Tai-Chi Double-Edged Sword",
+        "requirements": {
+          "STR": 80,
+          "M-C": 105
+        }
+      },
+      {
+        "tl": 87,
+        "name": "PAW OF TIGER",
+        "requirements": {
+          "STR": 87,
+          "M-C": 108
+        },
+        "notes": "4x rare"
+      },
+      {
+        "tl": 94,
+        "name": "PEACEMAKER",
+        "requirements": {
+          "STR": 94,
+          "M-C": 112
+        },
+        "notes": "Tech Parts"
+      },
+      {
+        "tl": 97,
+        "name": "VEIN RIPPER",
+        "requirements": {
+          "STR": 97,
+          "M-C": 113
+        },
+        "notes": "4x rare"
+      },
+      {
+        "tl": 100,
+        "name": "BLADE OF CERES",
+        "requirements": {
+          "STR": 100,
+          "M-C": 115
+        },
+        "notes": "5x rare"
+      },
+      {
+        "tl": 104,
+        "name": "THE DENTIST",
+        "requirements": {
+          "STR": 104,
+          "M-C": 117
+        },
+        "notes": "Tech Parts"
+      },
+      {
+        "tl": 112,
+        "name": "PAW OF BEAR",
+        "requirements": {
+          "STR": 112,
+          "M-C": 121
+        },
+        "notes": "5x rare"
+      }
+    ],
+    "high_tech": [
+      {
+        "tl": 5,
+        "name": "Beggar Electroshocker",
+        "requirements": {
+          "STR": 5,
+          "M-C": 12,
+          "T-C": 6
+        }
+      },
+      {
+        "tl": 29,
+        "name": "Unlabeled Electroshocker",
+        "requirements": {
+          "STR": 15,
+          "M-C": 37,
+          "T-C": 18
+        }
+      },
+      {
+        "tl": 37,
+        "name": "Laserblade",
+        "requirements": {
+          "STR": 37,
+          "M-C": 71,
+          "T-C": 46
+        }
+      },
+      {
+        "tl": 53,
+        "name": "Electroshocker",
+        "requirements": {
+          "STR": 32,
+          "M-C": 65,
+          "T-C": 40
+        }
+      },
+      {
+        "tl": 62,
+        "name": "Laserblade II",
+        "requirements": {
+          "STR": 62,
+          "M-C": 93,
+          "T-C": 63
+        }
+      },
+      {
+        "tl": 71,
+        "name": "Tangent High-Voltage Shocker",
+        "requirements": {
+          "STR": 71,
+          "M-C": 100,
+          "T-C": 69
+        }
+      },
+      {
+        "tl": 76,
+        "name": "Long Laserblade",
+        "requirements": {
+          "STR": 76,
+          "M-C": 103,
+          "T-C": 72
+        }
+      },
+      {
+        "tl": 83,
+        "name": "Long Laserblade II",
+        "requirements": {
+          "STR": 83,
+          "M-C": 106,
+          "T-C": 76
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Energy Soulblade",
+        "requirements": {
+          "STR": 90,
+          "M-C": 110,
+          "T-C": 79
+        },
+        "notes": "Worm Tunnels"
+      },
+      {
+        "tl": 91,
+        "name": "ELECTRIC TEMPEST",
+        "requirements": {
+          "STR": 91,
+          "M-C": 110,
+          "T-C": 79
+        },
+        "notes": "4x rare"
+      },
+      {
+        "tl": 110,
+        "name": "THUNDERBOLT",
+        "requirements": {
+          "STR": 110,
+          "M-C": 120,
+          "T-C": 87
+        },
+        "notes": "5x rare"
+      },
+      {
+        "tl": 115,
+        "name": "DEVILS GRACE",
+        "requirements": {
+          "STR": 115,
+          "M-C": 122,
+          "T-C": 89
+        },
+        "notes": "6x rare"
+      }
+    ]
+  },
+  "heavy_weapons": {
+    "grenades": [
+      {
+        "tl": 5,
+        "name": "Self-Constructed Trash Grenade",
+        "requirements": {
+          "STR": 5,
+          "H-C": 12
+        }
+      },
+      {
+        "tl": 16,
+        "name": "Unlabeled Hand Grenade",
+        "requirements": {
+          "STR": 16,
+          "H-C": 40
+        }
+      },
+      {
+        "tl": 21,
+        "name": "Trash Hand Grenade",
+        "requirements": {
+          "STR": 21,
+          "H-C": 51
+        }
+      },
+      {
+        "tl": 31,
+        "name": "Hand Grenade",
+        "requirements": {
+          "STR": 31,
+          "H-C": 63
+        }
+      },
+      {
+        "tl": 52,
+        "name": "Tangent Hand Grenade",
+        "requirements": {
+          "STR": 52,
+          "H-C": 85
+        }
+      },
+      {
+        "tl": 75,
+        "name": "TG-275 Freedom Strike",
+        "requirements": {
+          "STR": 75,
+          "H-C": 102
+        },
+        "notes": "Twilight Guardian Epic Reward"
+      }
+    ],
+    "grenade_launchers": [
+      {
+        "tl": 7,
+        "name": "Street Model Grenade Launcher",
+        "requirements": {
+          "STR": 7,
+          "H-C": 17
+        }
+      },
+      {
+        "tl": 23,
+        "name": "Grenade Launcher",
+        "requirements": {
+          "STR": 23,
+          "H-C": 53
+        }
+      },
+      {
+        "tl": 42,
+        "name": "Tangent GL-253c Launcher",
+        "requirements": {
+          "STR": 42,
+          "H-C": 76
+        }
+      }
+    ],
+    "rocket_launchers": [
+      {
+        "tl": 34,
+        "name": "'Defender' Rocket Launcher",
+        "requirements": {
+          "STR": 34,
+          "H-C": 67
+        }
+      },
+      {
+        "tl": 42,
+        "name": "Basic Anti Vehicle Rocket Launcher",
+        "requirements": {
+          "STR": 42,
+          "H-C": 76
+        }
+      },
+      {
+        "tl": 48,
+        "name": "Rocket Launcher",
+        "requirements": {
+          "STR": 48,
+          "H-C": 81
+        }
+      },
+      {
+        "tl": 64,
+        "name": "Anti Vehicle Rocket Launcher",
+        "requirements": {
+          "STR": 64,
+          "H-C": 95
+        }
+      },
+      {
+        "tl": 67,
+        "name": "Ryker Rocket Launcher",
+        "requirements": {
+          "STR": 67,
+          "H-C": 97
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Judgement Day Launcher",
+        "requirements": {
+          "STR": 90,
+          "H-C": 110
+        },
+        "notes": "Doom Harbinger"
+      },
+      {
+        "tl": 98,
+        "name": "Advanced Anti Vehicle Rocket Launcher",
+        "requirements": {
+          "STR": 89,
+          "H-C": 109
+        }
+      },
+      {
+        "tl": 110,
+        "name": "MOON STRIKER",
+        "requirements": {
+          "STR": 110,
+          "H-C": 120
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "gatling_cannons": [
+      {
+        "tl": 40,
+        "name": "Unlabeled Gatling Cannon",
+        "requirements": {
+          "STR": 40,
+          "H-C": 75
+        }
+      },
+      {
+        "tl": 63,
+        "name": "Gatling Cannon",
+        "requirements": {
+          "STR": 63,
+          "H-C": 94
+        }
+      },
+      {
+        "tl": 63,
+        "name": "Gatling Cannon (alt)",
+        "requirements": {
+          "STR": 63,
+          "H-C": 94
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Tangent Speed Gun",
+        "requirements": {
+          "STR": 75,
+          "H-C": 102
+        }
+      },
+      {
+        "tl": 81,
+        "name": "Tangent Gatling Cannon",
+        "requirements": {
+          "STR": 81,
+          "H-C": 105
+        }
+      }
+    ],
+    "flamers": [
+      {
+        "tl": 24,
+        "name": "Self-Constructed 'Spraycan' Flamer",
+        "requirements": {
+          "STR": 24,
+          "H-C": 55
+        }
+      },
+      {
+        "tl": 46,
+        "name": "HEW F24 Flamer",
+        "requirements": {
+          "STR": 46,
+          "H-C": 80
+        }
+      },
+      {
+        "tl": 70,
+        "name": "NCPD 'Cleansing' Flamethrower",
+        "requirements": {
+          "STR": 70,
+          "H-C": 100
+        }
+      },
+      {
+        "tl": 98,
+        "name": "DEVOURER",
+        "requirements": {
+          "STR": 98,
+          "H-C": 114
+        },
+        "notes": "Tech Parts"
+      }
+    ],
+    "laser_cannons": [
+      {
+        "tl": 19,
+        "name": "Unlabeled Lasercannon",
+        "requirements": {
+          "STR": 19,
+          "H-C": 47,
+          "T-C": 23
+        }
+      },
+      {
+        "tl": 50,
+        "name": "Laser Cannon",
+        "requirements": {
+          "STR": 50,
+          "H-C": 83,
+          "T-C": 56
+        }
+      },
+      {
+        "tl": 69,
+        "name": "Ryker Lasercannon",
+        "requirements": {
+          "STR": 69,
+          "H-C": 99,
+          "T-C": 68
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Prototype Tangent-Laserbeam-Cannon",
+        "requirements": {
+          "STR": 75,
+          "H-C": 102,
+          "T-C": 71
+        }
+      },
+      {
+        "tl": 90,
+        "name": "DOY Raygun Cannon",
+        "requirements": {
+          "STR": 90,
+          "H-C": 110,
+          "T-C": 79
+        }
+      },
+      {
+        "tl": 90,
+        "name": "S.T.O.R.M. LASER",
+        "requirements": {
+          "STR": 90,
+          "H-C": 110,
+          "T-C": 79
+        },
+        "notes": "Malfunctioning S.T.O.R.M Unit"
+      }
+    ],
+    "plasma_cannons": [
+      {
+        "tl": 40,
+        "name": "HEW 'Slipstream' Plasma Wave",
+        "requirements": {
+          "STR": 40,
+          "H-C": 75,
+          "T-C": 50
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Unlabeled Plasma Cannon",
+        "requirements": {
+          "STR": 55,
+          "H-C": 87,
+          "T-C": 59
+        }
+      },
+      {
+        "tl": 63,
+        "name": "A&W 'Burning Air' Plasma Wave",
+        "requirements": {
+          "STR": 63,
+          "H-C": 94,
+          "T-C": 64
+        }
+      },
+      {
+        "tl": 72,
+        "name": "Plasma Cannon",
+        "requirements": {
+          "STR": 72,
+          "H-C": 101,
+          "T-C": 70
+        }
+      },
+      {
+        "tl": 81,
+        "name": "Tangent Plasma Wave",
+        "requirements": {
+          "STR": 81,
+          "H-C": 105,
+          "T-C": 75
+        }
+      },
+      {
+        "tl": 84,
+        "name": "Tangent Plasma Cannon",
+        "requirements": {
+          "STR": 84,
+          "H-C": 107,
+          "T-C": 76
+        }
+      },
+      {
+        "tl": 100,
+        "name": "RAVAGER",
+        "requirements": {
+          "STR": 100,
+          "H-C": 115,
+          "T-C": 83
+        },
+        "notes": "Tech Parts"
+      },
+      {
+        "tl": 105,
+        "name": "CURSED SOUL",
+        "requirements": {
+          "STR": 105,
+          "H-C": 117,
+          "T-C": 85
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "fusion_cannons": [
+      {
+        "tl": 58,
+        "name": "Unlabeled 'Atomsmelt' Cannon",
+        "requirements": {
+          "STR": 58,
+          "H-C": 90,
+          "T-C": 61
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Fusion Cannon",
+        "requirements": {
+          "STR": 75,
+          "H-C": 102,
+          "T-C": 71
+        }
+      },
+      {
+        "tl": 87,
+        "name": "NCPD 'TriDe' Fusion Cannon",
+        "requirements": {
+          "STR": 87,
+          "H-C": 108,
+          "T-C": 77
+        }
+      },
+      {
+        "tl": 107,
+        "name": "MALEDICTION",
+        "requirements": {
+          "STR": 107,
+          "H-C": 118,
+          "T-C": 86
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "raygun_cannons": [
+      {
+        "tl": 61,
+        "name": "HEW 'Burner' RC275",
+        "requirements": {
+          "STR": 61,
+          "H-C": 92,
+          "T-C": 63
+        }
+      },
+      {
+        "tl": 78,
+        "name": "RayGun Cannon",
+        "requirements": {
+          "STR": 78,
+          "H-C": 104,
+          "T-C": 73
+        }
+      },
+      {
+        "tl": 90,
+        "name": "NCPD 'Special' RC13 Raycannon",
+        "requirements": {
+          "STR": 90,
+          "H-C": 110,
+          "T-C": 79
+        }
+      },
+      {
+        "tl": 115,
+        "name": "DOOM BEAMER",
+        "requirements": {
+          "STR": 115,
+          "H-C": 122,
+          "T-C": 89
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "freezer_cannons": [
+      {
+        "tl": 28,
+        "name": "Unlabeled Freezer Cannon",
+        "requirements": {
+          "STR": 28,
+          "H-C": 60,
+          "T-C": 35
+        }
+      },
+      {
+        "tl": 44,
+        "name": "Freezer Cannon",
+        "requirements": {
+          "STR": 44,
+          "H-C": 78,
+          "T-C": 52
+        }
+      },
+      {
+        "tl": 65,
+        "name": "Tangent Freezer Cannon",
+        "requirements": {
+          "STR": 65,
+          "H-C": 95,
+          "T-C": 65
+        }
+      }
+    ],
+    "anti_air_rocket_launchers": [
+      {
+        "tl": 49,
+        "name": "Basic Anti Air Rocket Launcher",
+        "requirements": {
+          "STR": 49,
+          "H-C": 82,
+          "T-C": 55
+        }
+      },
+      {
+        "tl": 72,
+        "name": "Anti Air Rocket Launcher",
+        "requirements": {
+          "STR": 72,
+          "H-C": 101,
+          "T-C": 70
+        }
+      },
+      {
+        "tl": 93,
+        "name": "Advanced Anti Air Rocket Launcher",
+        "requirements": {
+          "STR": 93,
+          "H-C": 111,
+          "T-C": 80
+        }
+      }
+    ]
+  },
+  "pistols": {
+    "standard_pistols": [
+      {
+        "tl": 2,
+        "name": "Lazar Gun",
+        "requirements": {
+          "DEX": 2,
+          "P-C": 5
+        }
+      },
+      {
+        "tl": 9,
+        "name": "A&W Colt 'Budget'",
+        "requirements": {
+          "DEX": 9,
+          "P-C": 22
+        }
+      },
+      {
+        "tl": 26,
+        "name": "A&W Street Model Gun",
+        "requirements": {
+          "DEX": 26,
+          "P-C": 57
+        }
+      },
+      {
+        "tl": 42,
+        "name": "Tangent 'Wasteland Eagle'",
+        "requirements": {
+          "DEX": 42,
+          "P-C": 76
+        }
+      },
+      {
+        "tl": 88,
+        "name": "WYATT EARP",
+        "requirements": {
+          "DEX": 88,
+          "P-C": 109
+        },
+        "notes": "5x rare"
+      }
+    ],
+    "sub_machine_guns": [
+      {
+        "tl": 7,
+        "name": "Mendicant SMG",
+        "requirements": {
+          "DEX": 7,
+          "P-C": 17
+        }
+      },
+      {
+        "tl": 20,
+        "name": "Street Model 'Uziel' SMG",
+        "requirements": {
+          "DEX": 20,
+          "P-C": 50
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Unlabeled Automatic Pistol",
+        "requirements": {
+          "DEX": 25,
+          "P-C": 56
+        }
+      },
+      {
+        "tl": 38,
+        "name": "S-337-f Submachine Gun",
+        "requirements": {
+          "DEX": 38,
+          "P-C": 72
+        }
+      },
+      {
+        "tl": 41,
+        "name": "Automatic Pistol",
+        "requirements": {
+          "DEX": 41,
+          "P-C": 75
+        }
+      },
+      {
+        "tl": 63,
+        "name": "A&W 'Rapidfire' SMG224",
+        "requirements": {
+          "DEX": 63,
+          "P-C": 94
+        }
+      },
+      {
+        "tl": 64,
+        "name": "Tangent Automatic Pistol",
+        "requirements": {
+          "DEX": 64,
+          "P-C": 95
+        }
+      },
+      {
+        "tl": 91,
+        "name": "LIBERATOR",
+        "requirements": {
+          "DEX": 91,
+          "P-C": 110
+        },
+        "notes": "5x rare"
+      }
+    ],
+    "nail_guns": [
+      {
+        "tl": 1,
+        "name": "Beggar Nailgun",
+        "requirements": {
+          "DEX": 1,
+          "P-C": 2
+        }
+      },
+      {
+        "tl": 4,
+        "name": "Unlabeled 'Pinfire' Nailgun",
+        "requirements": {
+          "DEX": 4,
+          "P-C": 10
+        }
+      },
+      {
+        "tl": 17,
+        "name": "A&W 'Needle' N31 Nailgun",
+        "requirements": {
+          "DEX": 17,
+          "P-C": 42
+        }
+      },
+      {
+        "tl": 31,
+        "name": "Ryker 'Legacy' N_v52 Nailgun",
+        "requirements": {
+          "DEX": 31,
+          "P-C": 63
+        }
+      }
+    ],
+    "rocket_pistols": [
+      {
+        "tl": 32,
+        "name": "Unlabeled Mini Rocketlauncher",
+        "requirements": {
+          "DEX": 32,
+          "P-C": 65
+        }
+      },
+      {
+        "tl": 46,
+        "name": "Mini Rocketlauncher",
+        "requirements": {
+          "DEX": 46,
+          "P-C": 80
+        }
+      },
+      {
+        "tl": 65,
+        "name": "Tangent Mini Rocketlauncher",
+        "requirements": {
+          "DEX": 65,
+          "P-C": 95
+        }
+      }
+    ],
+    "gatling_pistols": [
+      {
+        "tl": 36,
+        "name": "Ryker 'Revver' Gatling",
+        "requirements": {
+          "DEX": 36,
+          "P-C": 70
+        }
+      },
+      {
+        "tl": 59,
+        "name": "Gatling Pistol",
+        "requirements": {
+          "DEX": 59,
+          "P-C": 90
+        }
+      },
+      {
+        "tl": 77,
+        "name": "Tangent 'Spitfire' Gatling Pistol",
+        "requirements": {
+          "DEX": 77,
+          "P-C": 103
+        }
+      }
+    ],
+    "laser_pistols": [
+      {
+        "tl": 15,
+        "name": "HEW 'Lightwand' L77x3",
+        "requirements": {
+          "DEX": 15,
+          "P-C": 37,
+          "T-C": 18
+        }
+      },
+      {
+        "tl": 18,
+        "name": "Tangent 'Substandard' Pulselaser Pistol",
+        "requirements": {
+          "DEX": 18,
+          "P-C": 45,
+          "T-C": 22
+        }
+      },
+      {
+        "tl": 46,
+        "name": "Ryker 'Glare' Laser Pistol",
+        "requirements": {
+          "DEX": 46,
+          "P-C": 80,
+          "T-C": 53
+        }
+      },
+      {
+        "tl": 64,
+        "name": "Tangent Pulselaser Pistol",
+        "requirements": {
+          "DEX": 65,
+          "P-C": 95,
+          "T-C": 65
+        }
+      },
+      {
+        "tl": 65,
+        "name": "HEW 'Jordan Special' LP-82a",
+        "requirements": {
+          "DEX": 65,
+          "P-C": 95,
+          "T-C": 65
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Prototype Tangent-Laserbeam-Pistol",
+        "requirements": {
+          "DEX": 75,
+          "P-C": 102,
+          "T-C": 71
+        }
+      },
+      {
+        "tl": 92,
+        "name": "Tangent Assault Pulselaser Pistol",
+        "requirements": {
+          "DEX": 92,
+          "P-C": 111,
+          "T-C": 80
+        }
+      },
+      {
+        "tl": 105,
+        "name": "BEAM OF HELL",
+        "requirements": {
+          "DEX": 105,
+          "P-C": 117,
+          "T-C": 85
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 113,
+        "name": "SLASHER",
+        "requirements": {
+          "DEX": 113,
+          "P-C": 121,
+          "T-C": 88
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "plasma_pistols": [
+      {
+        "tl": 51,
+        "name": "A&W PP183k Plasma Pistol",
+        "requirements": {
+          "DEX": 51,
+          "P-C": 84,
+          "T-C": 56
+        }
+      },
+      {
+        "tl": 68,
+        "name": "Plasma Pistol",
+        "requirements": {
+          "DEX": 68,
+          "P-C": 98,
+          "T-C": 67
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Ryker 'Napalm' PP_v42",
+        "requirements": {
+          "DEX": 80,
+          "P-C": 105,
+          "T-C": 75
+        }
+      },
+      {
+        "tl": 100,
+        "name": "JUDGE",
+        "requirements": {
+          "DEX": 100,
+          "P-C": 115,
+          "T-C": 83
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "fusion_pistols": [
+      {
+        "tl": 54,
+        "name": "Street Model 'Welder' Fusion Pistol",
+        "requirements": {
+          "DEX": 54,
+          "P-C": 86,
+          "T-C": 58
+        }
+      },
+      {
+        "tl": 71,
+        "name": "Fusion Pistol",
+        "requirements": {
+          "DEX": 71,
+          "P-C": 100,
+          "T-C": 69
+        }
+      },
+      {
+        "tl": 83,
+        "name": "Ryker 'Atomfist' FP_v26 Fusion Pistol",
+        "requirements": {
+          "DEX": 83,
+          "P-C": 106,
+          "T-C": 76
+        }
+      },
+      {
+        "tl": 113,
+        "name": "EXECUTIONER",
+        "requirements": {
+          "DEX": 113,
+          "P-C": 121,
+          "T-C": 88
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "ray_pistols": [
+      {
+        "tl": 57,
+        "name": "Unlabeled 'Sunray' Raypistol",
+        "requirements": {
+          "DEX": 57,
+          "P-C": 89,
+          "T-C": 60
+        }
+      },
+      {
+        "tl": 74,
+        "name": "RayGun pistol",
+        "requirements": {
+          "DEX": 74,
+          "P-C": 102,
+          "T-C": 71
+        }
+      },
+      {
+        "tl": 86,
+        "name": "DOY Raypistol",
+        "requirements": {
+          "DEX": 86,
+          "P-C": 108,
+          "T-C": 77
+        }
+      },
+      {
+        "tl": 86,
+        "name": "Tangent 'Blacksun' RP-97",
+        "requirements": {
+          "DEX": 86,
+          "P-C": 108,
+          "T-C": 77
+        }
+      },
+      {
+        "tl": 108,
+        "name": "RAY OF LAST HOPE",
+        "requirements": {
+          "DEX": 108,
+          "P-C": 119,
+          "T-C": 86
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "freezer_pistols": [
+      {
+        "tl": 24,
+        "name": "Unlabeled 'Chill' Freezer Pistol",
+        "requirements": {
+          "DEX": 24,
+          "P-C": 55,
+          "T-C": 30
+        }
+      },
+      {
+        "tl": 40,
+        "name": "IC-E-4453 Freezer Pistol",
+        "requirements": {
+          "DEX": 40,
+          "P-C": 75,
+          "T-C": 50
+        }
+      },
+      {
+        "tl": 61,
+        "name": "Ryker 'Pocketblizzard' FP_v224",
+        "requirements": {
+          "DEX": 61,
+          "P-C": 92,
+          "T-C": 63
+        }
+      }
+    ]
+  },
+  "rifles": {
+    "standard_rifles": [
+      {
+        "tl": 2,
+        "name": "Lazar Rifle",
+        "requirements": {
+          "DEX": 2,
+          "R-C": 5
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Standard Street Model Rifle",
+        "requirements": {
+          "DEX": 5,
+          "R-C": 12
+        }
+      },
+      {
+        "tl": 21,
+        "name": "Enhanced Street Model Rifle",
+        "requirements": {
+          "DEX": 21,
+          "R-C": 51
+        }
+      },
+      {
+        "tl": 40,
+        "name": "A&W 'Steady' RF-113 Rifle",
+        "requirements": {
+          "DEX": 40,
+          "R-C": 75
+        }
+      }
+    ],
+    "assault_rifles": [
+      {
+        "tl": 6,
+        "name": "Mendicant Rifle",
+        "requirements": {
+          "DEX": 6,
+          "R-C": 15
+        }
+      },
+      {
+        "tl": 13,
+        "name": "Archer 'Companion' Rifle",
+        "requirements": {
+          "DEX": 13,
+          "R-C": 32
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Assault Rifle",
+        "requirements": {
+          "DEX": 30,
+          "R-C": 62
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Assault Rifle (alt)",
+        "requirements": {
+          "DEX": 30,
+          "R-C": 62
+        }
+      },
+      {
+        "tl": 44,
+        "name": "Tangent Assault Rifle",
+        "requirements": {
+          "DEX": 44,
+          "R-C": 78
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Tsunami Assault Rifle",
+        "requirements": {
+          "DEX": 75,
+          "R-C": 102
+        },
+        "notes": "Tsunami Syndicate Epic Reward"
+      },
+      {
+        "tl": 93,
+        "name": "PAIN EASER",
+        "requirements": {
+          "DEX": 93,
+          "R-C": 111
+        },
+        "notes": "5x rare"
+      }
+    ],
+    "gatling_rifles": [
+      {
+        "tl": 38,
+        "name": "Unlabeled Gatling Rifle",
+        "requirements": {
+          "DEX": 38,
+          "R-C": 72
+        }
+      },
+      {
+        "tl": 61,
+        "name": "Gatling Rifle",
+        "requirements": {
+          "DEX": 61,
+          "R-C": 92
+        }
+      },
+      {
+        "tl": 79,
+        "name": "Tangent Gatling Rifle",
+        "requirements": {
+          "DEX": 79,
+          "R-C": 104
+        }
+      }
+    ],
+    "shotguns": [
+      {
+        "tl": 9,
+        "name": "Pumpgun",
+        "requirements": {
+          "DEX": 9,
+          "R-C": 22
+        }
+      },
+      {
+        "tl": 23,
+        "name": "A&W 'Protector' Pumpgun",
+        "requirements": {
+          "DEX": 23,
+          "R-C": 53
+        }
+      },
+      {
+        "tl": 35,
+        "name": "Tangent 'Enforcer' Pumpgun",
+        "requirements": {
+          "DEX": 35,
+          "R-C": 68
+        }
+      },
+      {
+        "tl": 87,
+        "name": "TERMINATOR",
+        "requirements": {
+          "DEX": 87,
+          "R-C": 108
+        },
+        "notes": "5x rare"
+      }
+    ],
+    "laser_rifles": [
+      {
+        "tl": 17,
+        "name": "Unlabeled 'Slowfire' Rifle",
+        "requirements": {
+          "DEX": 17,
+          "R-C": 42,
+          "T-C": 21
+        }
+      },
+      {
+        "tl": 26,
+        "name": "Tangent 'Substandard' Pulselaser Rifle",
+        "requirements": {
+          "DEX": 26,
+          "R-C": 57,
+          "T-C": 32
+        }
+      },
+      {
+        "tl": 48,
+        "name": "Tangent 'Sureshot' Laser Rifle",
+        "requirements": {
+          "DEX": 48,
+          "R-C": 81,
+          "T-C": 55
+        }
+      },
+      {
+        "tl": 52,
+        "name": "Tangent Pulselaser Rifle",
+        "requirements": {
+          "DEX": 52,
+          "R-C": 85,
+          "T-C": 57
+        }
+      },
+      {
+        "tl": 67,
+        "name": "Ryker Laser Rifle LDR_v872+C247",
+        "requirements": {
+          "DEX": 67,
+          "R-C": 97,
+          "T-C": 66
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Prototype Tangent-Laserbeam-Rifle",
+        "requirements": {
+          "DEX": 75,
+          "R-C": 102,
+          "T-C": 71
+        }
+      },
+      {
+        "tl": 81,
+        "name": "Tangent 'Stabber' Pulselaser Rifle",
+        "requirements": {
+          "DEX": 81,
+          "R-C": 105,
+          "T-C": 75
+        }
+      },
+      {
+        "tl": 110,
+        "name": "HEALING LIGHT",
+        "requirements": {
+          "DEX": 110,
+          "R-C": 120,
+          "T-C": 87
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 115,
+        "name": "DISRUPTOR",
+        "requirements": {
+          "DEX": 115,
+          "R-C": 122,
+          "T-C": 89
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "plasma_rifles": [
+      {
+        "tl": 53,
+        "name": "HEW 'Liquid Fire' Rifle",
+        "requirements": {
+          "DEX": 53,
+          "R-C": 85,
+          "T-C": 58
+        }
+      },
+      {
+        "tl": 70,
+        "name": "Plasma Rifle",
+        "requirements": {
+          "DEX": 70,
+          "R-C": 100,
+          "T-C": 68
+        }
+      },
+      {
+        "tl": 82,
+        "name": "Enhanced Plasma Rifle",
+        "requirements": {
+          "DEX": 82,
+          "R-C": 106,
+          "T-C": 75
+        }
+      },
+      {
+        "tl": 114,
+        "name": "FIRST LOVE",
+        "requirements": {
+          "DEX": 114,
+          "R-C": 122,
+          "T-C": 89
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "fusion_rifles": [
+      {
+        "tl": 56,
+        "name": "Tangent 'Lightbringer' FR-118",
+        "requirements": {
+          "DEX": 56,
+          "R-C": 88,
+          "T-C": 60
+        }
+      },
+      {
+        "tl": 73,
+        "name": "Fusion Rifle",
+        "requirements": {
+          "DEX": 73,
+          "R-C": 101,
+          "T-C": 70
+        }
+      },
+      {
+        "tl": 85,
+        "name": "Tangent 'Lightbringer 2' FR-345",
+        "requirements": {
+          "DEX": 85,
+          "R-C": 107,
+          "T-C": 77
+        }
+      },
+      {
+        "tl": 105,
+        "name": "REDEEMER",
+        "requirements": {
+          "DEX": 105,
+          "R-C": 117,
+          "T-C": 85
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "raygun_rifles": [
+      {
+        "tl": 59,
+        "name": "HEW 'Lightcaster' Raygun",
+        "requirements": {
+          "DEX": 59,
+          "R-C": 90,
+          "T-C": 61
+        }
+      },
+      {
+        "tl": 76,
+        "name": "R-AS331 Raygun",
+        "requirements": {
+          "DEX": 76,
+          "R-C": 103,
+          "T-C": 72
+        }
+      },
+      {
+        "tl": 88,
+        "name": "DOY Raygun",
+        "requirements": {
+          "DEX": 88,
+          "R-C": 109,
+          "T-C": 78
+        }
+      },
+      {
+        "tl": 88,
+        "name": "S.T.O.R.M. Raygun 'Reza's Gaze'",
+        "requirements": {
+          "DEX": 88,
+          "R-C": 109,
+          "T-C": 78
+        }
+      },
+      {
+        "tl": 98,
+        "name": "RAY OF GOD",
+        "requirements": {
+          "DEX": 98,
+          "R-C": 114,
+          "T-C": 82
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "freezer_rifles": [
+      {
+        "tl": 26,
+        "name": "A&W 'Snowflake' Freezer",
+        "requirements": {
+          "DEX": 26,
+          "R-C": 57,
+          "T-C": 32
+        }
+      },
+      {
+        "tl": 42,
+        "name": "Arctic Winter' Freezer",
+        "requirements": {
+          "DEX": 42,
+          "R-C": 76,
+          "T-C": 51
+        }
+      },
+      {
+        "tl": 63,
+        "name": "Tangent 'Ice Age' FZ-31b Freezer",
+        "requirements": {
+          "DEX": 63,
+          "R-C": 94,
+          "T-C": 64
+        }
+      },
+      {
+        "tl": 101,
+        "name": "THUNDERSTORM",
+        "requirements": {
+          "DEX": 101,
+          "R-C": 115,
+          "T-C": 83
+        },
+        "notes": "6x rare"
+      }
+    ],
+    "sniper_rifles": [
+      {
+        "tl": 17,
+        "name": "Tangent B1 Rifle",
+        "requirements": {
+          "DEX": 17,
+          "R-C": 42,
+          "T-C": 21
+        }
+      },
+      {
+        "tl": 38,
+        "name": "Tangent Sniper Rifle",
+        "requirements": {
+          "DEX": 38,
+          "R-C": 72,
+          "T-C": 47
+        }
+      },
+      {
+        "tl": 79,
+        "name": "Tangent 'Commando' Sniper Rifle",
+        "requirements": {
+          "DEX": 79,
+          "R-C": 104,
+          "T-C": 74
+        }
+      },
+      {
+        "tl": 111,
+        "name": "SILENT HUNTER",
+        "requirements": {
+          "DEX": 111,
+          "R-C": 120,
+          "T-C": 87
+        },
+        "notes": "6x rare"
+      }
+    ]
+  },
+  "psi_modules": {
+    "ppu_modules": [
+      {
+        "tl": 1,
+        "name": "Crahn ParaShock Bolt",
+        "requirements": {
+          "PSI": 1,
+          "PPU": 2,
+          "MST": 1,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Basic Resist Booster 1",
+        "requirements": {
+          "PSI": 3,
+          "PPU": 7,
+          "MST": 3,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Deflector",
+        "requirements": {
+          "PSI": 3,
+          "PPU": 7,
+          "MST": 3,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Heal",
+        "requirements": {
+          "PSI": 3,
+          "PPU": 7,
+          "MST": 3,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Melee Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Parashockball",
+        "requirements": {
+          "PSI": 3,
+          "PPU": 7,
+          "MST": 3,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 3,
+        "name": "Crahn Supporter Booster 1",
+        "requirements": {
+          "PSI": 3,
+          "PPU": 7,
+          "MST": 3,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 4,
+        "name": "Crahn Creature Focus",
+        "requirements": {
+          "PSI": 4,
+          "PPU": 10,
+          "MST": 5,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Constructskill Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Drone Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Heavy Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Pistol Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn PSI Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Rifle Combat Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Spy Booster 1",
+        "requirements": {
+          "PSI": 5,
+          "PPU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 7,
+        "name": "Crahn Deflector Sanctum",
+        "requirements": {
+          "PSI": 7,
+          "PPU": 17,
+          "MST": 8,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 8,
+        "name": "Crahn Creature Focus",
+        "requirements": {
+          "PSI": 8,
+          "PPU": 20,
+          "MST": 10,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 8,
+        "name": "Crahn Holy ParaShock Bolt",
+        "requirements": {
+          "PSI": 8,
+          "PPU": 20,
+          "MST": 10,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 9,
+        "name": "Crahn Group Deflector",
+        "requirements": {
+          "PSI": 9,
+          "PPU": 22,
+          "MST": 11,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 9,
+        "name": "Crahn Heal Sanctum",
+        "requirements": {
+          "PSI": 9,
+          "PPU": 22,
+          "MST": 11,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 12,
+        "name": "Crahn Parashockball Blast",
+        "requirements": {
+          "PSI": 12,
+          "PPU": 30,
+          "MST": 15,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 13,
+        "name": "Crahn Holy Parashockball",
+        "requirements": {
+          "PSI": 13,
+          "PPU": 32,
+          "MST": 16,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 15,
+        "name": "Crahn Heal Group",
+        "requirements": {
+          "PSI": 15,
+          "PPU": 37,
+          "MST": 18,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 16,
+        "name": "Crahn Creature Focus",
+        "requirements": {
+          "PSI": 16,
+          "PPU": 40,
+          "MST": 20,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 18,
+        "name": "Crahn Basic Resist Booster 2",
+        "requirements": {
+          "PSI": 18,
+          "PPU": 45,
+          "MST": 22,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 24,
+        "name": "Crahn Blessed Creature Focus",
+        "requirements": {
+          "PSI": 24,
+          "PPU": 55,
+          "MST": 30,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 25,
+        "name": "Crahn Shelter",
+        "requirements": {
+          "PSI": 25,
+          "PPU": 56,
+          "MST": 31,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 27,
+        "name": "Crahn Parashock Lance",
+        "requirements": {
+          "PSI": 27,
+          "PPU": 58,
+          "MST": 33,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 28,
+        "name": "Crahn Shelter Sanctum",
+        "requirements": {
+          "PSI": 28,
+          "PPU": 60,
+          "MST": 35,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 29,
+        "name": "Crahn Holy Damage Boost",
+        "requirements": {
+          "PSI": 29,
+          "PPU": 61,
+          "MST": 36,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 29,
+        "name": "Crahn Holy Parashockball Blast",
+        "requirements": {
+          "PSI": 29,
+          "PPU": 61,
+          "MST": 36,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 32,
+        "name": "Crahn Group Shelter",
+        "requirements": {
+          "PSI": 32,
+          "PPU": 65,
+          "MST": 40,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 35,
+        "name": "Crahn Blessed Creature Focus",
+        "requirements": {
+          "PSI": 35,
+          "PPU": 68,
+          "MST": 43,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 35,
+        "name": "Crahn Blessed Deflector",
+        "requirements": {
+          "PSI": 35,
+          "PPU": 68,
+          "MST": 43,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 39,
+        "name": "Crahn Basic Resist Booster 3",
+        "requirements": {
+          "PSI": 39,
+          "PPU": 74,
+          "MST": 48,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn Distract Mind",
+        "requirements": {
+          "PSI": 40,
+          "PPU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn Hazard Resist Booster 1",
+        "requirements": {
+          "PSI": 40,
+          "PPU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn Heat Resist Booster 1",
+        "requirements": {
+          "PSI": 40,
+          "PPU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn Provoke Enemy",
+        "requirements": {
+          "PSI": 40,
+          "PPU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn PSI Shield",
+        "requirements": {
+          "PSI": 40,
+          "PPU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 41,
+        "name": "Crahn Blessed Deflector Sanctum",
+        "requirements": {
+          "PSI": 41,
+          "PPU": 78,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 41,
+        "name": "Crahn Holy Damage Boost Sanctum",
+        "requirements": {
+          "PSI": 41,
+          "PPU": 78,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 45,
+        "name": "Crahn Blessed Creature Focus",
+        "requirements": {
+          "PSI": 45,
+          "PPU": 90,
+          "MST": 53,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 45,
+        "name": "Crahn Blessed Group Deflector",
+        "requirements": {
+          "PSI": 45,
+          "PPU": 90,
+          "MST": 53,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 46,
+        "name": "Crahn Holy Parashock Lance",
+        "requirements": {
+          "PSI": 46,
+          "PPU": 93,
+          "MST": 53,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 52,
+        "name": "Crahn Resurrection",
+        "requirements": {
+          "PSI": 52,
+          "PPU": 111,
+          "MST": 57,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 54,
+        "name": "Crahn ParaShock Barrel",
+        "requirements": {
+          "PSI": 54,
+          "PPU": 116,
+          "MST": 58,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Blessed Heal",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Constructskill Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Drone Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Heavy Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Melee Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Pistol Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn PSI Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Rifle Combat Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Spy Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Supporter Booster 2",
+        "requirements": {
+          "PSI": 55,
+          "PPU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 56,
+        "name": "Crahn Parashock Halo",
+        "requirements": {
+          "PSI": 56,
+          "PPU": 118,
+          "MST": 60,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 58,
+        "name": "Crahn Blessed Heal Sanctum",
+        "requirements": {
+          "PSI": 58,
+          "PPU": 119,
+          "MST": 61,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 60,
+        "name": "Crahn Antidote",
+        "requirements": {
+          "PSI": 60,
+          "PPU": 120,
+          "MST": 62,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 60,
+        "name": "Crahn Holy Creature Focus",
+        "requirements": {
+          "PSI": 60,
+          "PPU": 120,
+          "MST": 62,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 62,
+        "name": "Crahn Blessed Shelter",
+        "requirements": {
+          "PSI": 62,
+          "PPU": 121,
+          "MST": 62,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 64,
+        "name": "Crahn Holy Deflector",
+        "requirements": {
+          "PSI": 64,
+          "PPU": 122,
+          "MST": 63,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 67,
+        "name": "Crahn Blessed Heal Group",
+        "requirements": {
+          "PSI": 67,
+          "PPU": 124,
+          "MST": 66,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 69,
+        "name": "Crahn Holy Deflector Sanctum",
+        "requirements": {
+          "PSI": 69,
+          "PPU": 125,
+          "MST": 68,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 70,
+        "name": "Crahn Holy Parashock Halo",
+        "requirements": {
+          "PSI": 70,
+          "PPU": 125,
+          "MST": 68,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Blessed Distract Mind",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Blessed Provoke Enemy",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Blessed PSI Shield",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Hazard Resist Booster 2",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Heat Resist Booster 2",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Holy Creature Focus",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Holy Group Deflector",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 75,
+        "name": "Crahn Holy ParaShock Barrel",
+        "requirements": {
+          "PSI": 75,
+          "PPU": 128,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 76,
+        "name": "Crahn Damageblocker",
+        "requirements": {
+          "PSI": 76,
+          "PPU": 128,
+          "MST": 72,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 78,
+        "name": "Crahn Blessed Shelter Sanctum",
+        "requirements": {
+          "PSI": 78,
+          "PPU": 129,
+          "MST": 73,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 79,
+        "name": "Crahn Blessed Group Shelter",
+        "requirements": {
+          "PSI": 79,
+          "PPU": 130,
+          "MST": 74,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 80,
+        "name": "Crahn Holy Antidote",
+        "requirements": {
+          "PSI": 80,
+          "PPU": 130,
+          "MST": 75,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 83,
+        "name": "Crahn Antiparalyse",
+        "requirements": {
+          "PSI": 83,
+          "PPU": 132,
+          "MST": 76,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 84,
+        "name": "Crahn Parashock Beam",
+        "requirements": {
+          "PSI": 84,
+          "PPU": 132,
+          "MST": 76,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 85,
+        "name": "Crahn Holy Heal",
+        "requirements": {
+          "PSI": 85,
+          "PPU": 133,
+          "MST": 77,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 88,
+        "name": "Crahn Holy Creature Focus",
+        "requirements": {
+          "PSI": 88,
+          "PPU": 134,
+          "MST": 78,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 91,
+        "name": "Crahn Holy Heal Sanctum",
+        "requirements": {
+          "PSI": 91,
+          "PPU": 136,
+          "MST": 79,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 93,
+        "name": "Crahn Holy Creature Focus",
+        "requirements": {
+          "PSI": 93,
+          "PPU": 137,
+          "MST": 80,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 94,
+        "name": "Crahn Blessed Antiparalyse",
+        "requirements": {
+          "PSI": 94,
+          "PPU": 137,
+          "MST": 80,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Constructskill Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Drone Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Hazard Resist Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Heat Resist Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Heavy Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Holy Damageblocker",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Holy Distract Mind",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Holy Provoke Enemy",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Holy PSI Shield",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Holy Shelter",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Melee Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Pistol Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn PSI Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Rifle Combat Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Spy Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 95,
+        "name": "Crahn Supporter Booster 3",
+        "requirements": {
+          "PSI": 95,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 96,
+        "name": "Crahn Holy Antipoison Sanctum",
+        "requirements": {
+          "PSI": 96,
+          "PPU": 138,
+          "MST": 81,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 98,
+        "name": "Crahn Holy Heal Group",
+        "requirements": {
+          "PSI": 98,
+          "PPU": 139,
+          "MST": 82,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 102,
+        "name": "Crahn Holy Shelter Sanctum",
+        "requirements": {
+          "PSI": 102,
+          "PPU": 141,
+          "MST": 84,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 102,
+        "name": "HOLY PARALYSIS",
+        "requirements": {
+          "PSI": 102,
+          "PPU": 141,
+          "MST": 84,
+          "PSI_AMP": 1
+        },
+        "notes": "Tech Parts"
+      },
+      {
+        "tl": 103,
+        "name": "Crahn Catharsis",
+        "requirements": {
+          "PSI": 103,
+          "PPU": 142,
+          "MST": 84,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 103,
+        "name": "Crahn Holy Antiparalyse",
+        "requirements": {
+          "PSI": 103,
+          "PPU": 142,
+          "MST": 84,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 104,
+        "name": "Crahn Holy Resurrection",
+        "requirements": {
+          "PSI": 104,
+          "PPU": 142,
+          "MST": 85,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 105,
+        "name": "Crahn Holy Group Shelter",
+        "requirements": {
+          "PSI": 105,
+          "PPU": 143,
+          "MST": 85,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 106,
+        "name": "Crahn Holy True Sight Sanctum",
+        "requirements": {
+          "PSI": 106,
+          "PPU": 143,
+          "MST": 85,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 110,
+        "name": "Crahn Holy Catharsis",
+        "requirements": {
+          "PSI": 110,
+          "PPU": 145,
+          "MST": 87,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 113,
+        "name": "Crahn Holy Catharsis Sanctum",
+        "requirements": {
+          "PSI": 113,
+          "PPU": 146,
+          "MST": 88,
+          "PSI_AMP": 1
+        }
+      }
+    ],
+    "apu_modules": [
+      {
+        "tl": 2,
+        "name": "Crahn Energy Bolt",
+        "requirements": {
+          "PSI": 2,
+          "APU": 5,
+          "MST": 2,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 5,
+        "name": "Crahn Fireball",
+        "requirements": {
+          "PSI": 5,
+          "APU": 12,
+          "MST": 6,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 7,
+        "name": "Crahn Energyball",
+        "requirements": {
+          "PSI": 7,
+          "APU": 17,
+          "MST": 8,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 10,
+        "name": "Crahn Toxicball",
+        "requirements": {
+          "PSI": 10,
+          "APU": 25,
+          "MST": 12,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 11,
+        "name": "Crahn Fireball Blast",
+        "requirements": {
+          "PSI": 11,
+          "APU": 27,
+          "MST": 13,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 14,
+        "name": "Crahn Holy Fireball",
+        "requirements": {
+          "PSI": 14,
+          "APU": 35,
+          "MST": 17,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 15,
+        "name": "Crahn Lightning Bolt",
+        "requirements": {
+          "PSI": 15,
+          "APU": 37,
+          "MST": 18,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 16,
+        "name": "Crahn Toxic Lance",
+        "requirements": {
+          "PSI": 16,
+          "APU": 40,
+          "MST": 20,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 17,
+        "name": "Crahn Holy Energyball",
+        "requirements": {
+          "PSI": 17,
+          "APU": 42,
+          "MST": 21,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 19,
+        "name": "Crahn Firelance",
+        "requirements": {
+          "PSI": 19,
+          "APU": 47,
+          "MST": 23,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 21,
+        "name": "Crahn Holy Energy Bolt",
+        "requirements": {
+          "PSI": 21,
+          "APU": 51,
+          "MST": 26,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 24,
+        "name": "Crahn Holy Toxicball",
+        "requirements": {
+          "PSI": 24,
+          "APU": 55,
+          "MST": 30,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 26,
+        "name": "Crahn Holy Fireball Blast",
+        "requirements": {
+          "PSI": 26,
+          "APU": 57,
+          "MST": 32,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 28,
+        "name": "Crahn Psi Attack 1",
+        "requirements": {
+          "PSI": 28,
+          "APU": 60,
+          "MST": 35,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 30,
+        "name": "Crahn Energyball Blast",
+        "requirements": {
+          "PSI": 30,
+          "APU": 62,
+          "MST": 37,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 32,
+        "name": "Crahn Multi Energy Bolt",
+        "requirements": {
+          "PSI": 32,
+          "APU": 65,
+          "MST": 40,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 33,
+        "name": "Crahn Toxicball Blast",
+        "requirements": {
+          "PSI": 33,
+          "APU": 66,
+          "MST": 41,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 35,
+        "name": "Crahn Energylance",
+        "requirements": {
+          "PSI": 35,
+          "APU": 68,
+          "MST": 43,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 37,
+        "name": "Crahn Energy Halo",
+        "requirements": {
+          "PSI": 37,
+          "APU": 71,
+          "MST": 46,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 38,
+        "name": "Crahn Holy Toxic Lance",
+        "requirements": {
+          "PSI": 38,
+          "APU": 72,
+          "MST": 47,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 39,
+        "name": "Crahn Holy Lightning Bolt",
+        "requirements": {
+          "PSI": 39,
+          "APU": 73,
+          "MST": 48,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 40,
+        "name": "Crahn Energy Barrel",
+        "requirements": {
+          "PSI": 40,
+          "APU": 75,
+          "MST": 50,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 43,
+        "name": "Crahn Holy Toxicball Blast",
+        "requirements": {
+          "PSI": 43,
+          "APU": 84,
+          "MST": 51,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 45,
+        "name": "Crahn Holy Energylance",
+        "requirements": {
+          "PSI": 45,
+          "APU": 90,
+          "MST": 53,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 48,
+        "name": "Crahn Multi Lightning Bolt",
+        "requirements": {
+          "PSI": 48,
+          "APU": 99,
+          "MST": 55,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 50,
+        "name": "Crahn Holy Energyball Blast",
+        "requirements": {
+          "PSI": 50,
+          "APU": 105,
+          "MST": 56,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 51,
+        "name": "Crahn Psi Attack 2",
+        "requirements": {
+          "PSI": 51,
+          "APU": 108,
+          "MST": 56,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 52,
+        "name": "Crahn Toxic Halo",
+        "requirements": {
+          "PSI": 52,
+          "APU": 111,
+          "MST": 57,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 53,
+        "name": "Crahn Holy Firelance",
+        "requirements": {
+          "PSI": 53,
+          "APU": 114,
+          "MST": 58,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 55,
+        "name": "Crahn Holy Energy Halo",
+        "requirements": {
+          "PSI": 55,
+          "APU": 118,
+          "MST": 59,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 59,
+        "name": "Crahn Toxic Barrel",
+        "requirements": {
+          "PSI": 59,
+          "APU": 120,
+          "MST": 61,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 63,
+        "name": "Crahn Fire Halo",
+        "requirements": {
+          "PSI": 63,
+          "APU": 122,
+          "MST": 64,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 66,
+        "name": "Crahn Fire Barrel",
+        "requirements": {
+          "PSI": 66,
+          "APU": 123,
+          "MST": 66,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 67,
+        "name": "Crahn Holy Toxic Halo",
+        "requirements": {
+          "PSI": 67,
+          "APU": 124,
+          "MST": 66,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 69,
+        "name": "Crahn Holy Multi Energy Bolt",
+        "requirements": {
+          "PSI": 69,
+          "APU": 125,
+          "MST": 68,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 72,
+        "name": "Crahn Holy Multi Lightning Bolt",
+        "requirements": {
+          "PSI": 72,
+          "APU": 126,
+          "MST": 70,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 74,
+        "name": "Crahn Holy Energy Barrel",
+        "requirements": {
+          "PSI": 74,
+          "APU": 127,
+          "MST": 71,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 76,
+        "name": "Crahn Holy Fire Halo",
+        "requirements": {
+          "PSI": 76,
+          "APU": 128,
+          "MST": 73,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 78,
+        "name": "Crahn Holy Toxic Barrel",
+        "requirements": {
+          "PSI": 78,
+          "APU": 129,
+          "MST": 74,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 81,
+        "name": "Crahn Anti Deflector",
+        "requirements": {
+          "PSI": 81,
+          "APU": 131,
+          "MST": 75,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 81,
+        "name": "Crahn Holy Fire Barrel",
+        "requirements": {
+          "PSI": 81,
+          "APU": 131,
+          "MST": 75,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 82,
+        "name": "Crahn Anti Shield",
+        "requirements": {
+          "PSI": 82,
+          "APU": 131,
+          "MST": 75,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 82,
+        "name": "Crahn Toxic Beam",
+        "requirements": {
+          "PSI": 82,
+          "APU": 131,
+          "MST": 75,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 87,
+        "name": "Crahn Anti Heal",
+        "requirements": {
+          "PSI": 87,
+          "APU": 134,
+          "MST": 77,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 87,
+        "name": "Crahn Energy Beam",
+        "requirements": {
+          "PSI": 87,
+          "APU": 134,
+          "MST": 77,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 90,
+        "name": "Chaos Queen Flameavalanche",
+        "requirements": {
+          "PSI": 90,
+          "APU": 135,
+          "MST": 79,
+          "PSI_AMP": 1
+        },
+        "notes": "Chaos Caves"
+      },
+      {
+        "tl": 90,
+        "name": "Crahn Fire Beam",
+        "requirements": {
+          "PSI": 90,
+          "APU": 135,
+          "MST": 79,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 98,
+        "name": "Crahn Holy Anti Deflector",
+        "requirements": {
+          "PSI": 98,
+          "APU": 139,
+          "MST": 82,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 101,
+        "name": "Crahn Holy Anti Shield",
+        "requirements": {
+          "PSI": 101,
+          "APU": 141,
+          "MST": 83,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 101,
+        "name": "HOLY LIGHTNING",
+        "requirements": {
+          "PSI": 101,
+          "APU": 141,
+          "MST": 83,
+          "PSI_AMP": 1
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 102,
+        "name": "Crahn Antibuff",
+        "requirements": {
+          "PSI": 102,
+          "APU": 141,
+          "MST": 84,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 103,
+        "name": "FIRE APOCALYPSE",
+        "requirements": {
+          "PSI": 103,
+          "APU": 142,
+          "MST": 84,
+          "PSI_AMP": 1
+        },
+        "notes": "5x rare"
+      },
+      {
+        "tl": 104,
+        "name": "Crahn Holy Anti Heal",
+        "requirements": {
+          "PSI": 104,
+          "APU": 142,
+          "MST": 85,
+          "PSI_AMP": 1
+        }
+      },
+      {
+        "tl": 107,
+        "name": "HOLY THUNDERSTORM",
+        "requirements": {
+          "PSI": 107,
+          "APU": 144,
+          "MST": 86,
+          "PSI_AMP": 1
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 108,
+        "name": "HOLY FIRESTORM",
+        "requirements": {
+          "PSI": 108,
+          "APU": 144,
+          "MST": 86,
+          "PSI_AMP": 1
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 110,
+        "name": "Crahn Holy Antibuff",
+        "requirements": {
+          "PSI": 110,
+          "APU": 145,
+          "MST": 87,
+          "PSI_AMP": 1
+        },
+        "notes": "6x rare"
+      },
+      {
+        "tl": 110,
+        "name": "HOLY PESTILENCE",
+        "requirements": {
+          "PSI": 110,
+          "APU": 145,
+          "MST": 87,
+          "PSI_AMP": 1
+        },
+        "notes": "6x rare"
+      }
+    ]
+  },
+  "drones": [
+    {
+      "tl": 3,
+      "name": "A&W Basic Lightweight Attack Drone",
+      "requirements": {
+        "DEX": 3,
+        "RCL": 7,
+        "WPW": 3
+      }
+    },
+    {
+      "tl": 5,
+      "name": "A&W Scout Drone SR-1",
+      "requirements": {
+        "DEX": 5,
+        "RCL": 12,
+        "WPW": 6
+      }
+    },
+    {
+      "tl": 6,
+      "name": "A&W Lightweight Attack Drone",
+      "requirements": {
+        "DEX": 6,
+        "RCL": 15,
+        "WPW": 7
+      }
+    },
+    {
+      "tl": 10,
+      "name": "A&W Light Assault Drone PI-1",
+      "requirements": {
+        "DEX": 10,
+        "RCL": 25,
+        "WPW": 12
+      }
+    },
+    {
+      "tl": 13,
+      "name": "A&W Medium Assault Drone AR-1",
+      "requirements": {
+        "DEX": 13,
+        "RCL": 32,
+        "WPW": 16
+      }
+    },
+    {
+      "tl": 15,
+      "name": "A&W Scout Drone MR-1",
+      "requirements": {
+        "DEX": 15,
+        "RCL": 37,
+        "WPW": 18
+      }
+    },
+    {
+      "tl": 15,
+      "name": "HEW Light Kamikaze Drone KK-100",
+      "requirements": {
+        "DEX": 15,
+        "RCL": 37,
+        "WPW": 18
+      }
+    },
+    {
+      "tl": 17,
+      "name": "HEW Light Assault Drone L-100",
+      "requirements": {
+        "DEX": 17,
+        "RCL": 42,
+        "WPW": 21
+      }
+    },
+    {
+      "tl": 20,
+      "name": "HEW Light Assault Drone SPL-100",
+      "requirements": {
+        "DEX": 20,
+        "RCL": 50,
+        "WPW": 25
+      }
+    },
+    {
+      "tl": 23,
+      "name": "HEW Light Assault Drone SF-100",
+      "requirements": {
+        "DEX": 23,
+        "RCL": 53,
+        "WPW": 28
+      }
+    },
+    {
+      "tl": 27,
+      "name": "HEW Light Support Drone MR-50",
+      "requirements": {
+        "DEX": 27,
+        "RCL": 58,
+        "WPW": 33
+      }
+    },
+    {
+      "tl": 30,
+      "name": "HEW Battle Drone RG-50",
+      "requirements": {
+        "DEX": 30,
+        "RCL": 62,
+        "WPW": 37
+      }
+    },
+    {
+      "tl": 34,
+      "name": "HEW Light War Drone RK-50",
+      "requirements": {
+        "DEX": 34,
+        "RCL": 67,
+        "WPW": 42
+      }
+    },
+    {
+      "tl": 37,
+      "name": "A&W Heavy Assault Drone GA-1",
+      "requirements": {
+        "DEX": 37,
+        "RCL": 71,
+        "WPW": 46
+      }
+    },
+    {
+      "tl": 40,
+      "name": "HEW Medium Assault Drone TL-100",
+      "requirements": {
+        "DEX": 40,
+        "RCL": 75,
+        "WPW": 50
+      }
+    },
+    {
+      "tl": 40,
+      "name": "HEW Medium Kamikaze Drone KK-200",
+      "requirements": {
+        "DEX": 40,
+        "RCL": 75,
+        "WPW": 50
+      }
+    },
+    {
+      "tl": 44,
+      "name": "HEW Medium Assault Drone PL-100",
+      "requirements": {
+        "DEX": 44,
+        "RCL": 78,
+        "WPW": 52
+      }
+    },
+    {
+      "tl": 45,
+      "name": "A&W Scout Drone LR-1",
+      "requirements": {
+        "DEX": 45,
+        "RCL": 79,
+        "WPW": 53
+      }
+    },
+    {
+      "tl": 47,
+      "name": "HEW Medium Assault Drone FA-100",
+      "requirements": {
+        "DEX": 47,
+        "RCL": 80,
+        "WPW": 54
+      }
+    },
+    {
+      "tl": 51,
+      "name": "HEW Heavy Support Drone MR-100",
+      "requirements": {
+        "DEX": 51,
+        "RCL": 84,
+        "WPW": 56
+      }
+    },
+    {
+      "tl": 54,
+      "name": "HEW Heavy Battle Drone RG-100",
+      "requirements": {
+        "DEX": 54,
+        "RCL": 86,
+        "WPW": 58
+      }
+    },
+    {
+      "tl": 57,
+      "name": "HEW Medium War Drone RK-250",
+      "requirements": {
+        "DEX": 57,
+        "RCL": 89,
+        "WPW": 60
+      }
+    },
+    {
+      "tl": 61,
+      "name": "A&W Advanced Assault Drone GA-2",
+      "requirements": {
+        "DEX": 61,
+        "RCL": 92,
+        "WPW": 63
+      }
+    },
+    {
+      "tl": 64,
+      "name": "HEW Heavy Assault Drone GAL-100",
+      "requirements": {
+        "DEX": 64,
+        "RCL": 95,
+        "WPW": 65
+      }
+    },
+    {
+      "tl": 67,
+      "name": "HEW Heavy Assault Drone PLC-100",
+      "requirements": {
+        "DEX": 67,
+        "RCL": 97,
+        "WPW": 66
+      }
+    },
+    {
+      "tl": 67,
+      "name": "HEW Heavy Kamikaze Drone KK-400",
+      "requirements": {
+        "DEX": 67,
+        "RCL": 97,
+        "WPW": 66
+      }
+    },
+    {
+      "tl": 71,
+      "name": "HEW Heavy Battle Drone FC-100",
+      "requirements": {
+        "DEX": 71,
+        "RCL": 100,
+        "WPW": 69
+      }
+    },
+    {
+      "tl": 74,
+      "name": "HEW Advanced Support Drone MR-1000",
+      "requirements": {
+        "DEX": 74,
+        "RCL": 102,
+        "WPW": 71
+      }
+    },
+    {
+      "tl": 78,
+      "name": "HEW Advanced Battle Drone RG-1000",
+      "requirements": {
+        "DEX": 78,
+        "RCL": 104,
+        "WPW": 73
+      }
+    },
+    {
+      "tl": 81,
+      "name": "HEW Heavy War Drone RK-500",
+      "requirements": {
+        "DEX": 81,
+        "RCL": 105,
+        "WPW": 75
+      }
+    },
+    {
+      "tl": 84,
+      "name": "HEW Particlebeam Drone PB-1",
+      "requirements": {
+        "DEX": 84,
+        "RCL": 107,
+        "WPW": 76
+      }
+    },
+    {
+      "tl": 88,
+      "name": "A&W Hellfire Assault Drone GA-3",
+      "requirements": {
+        "DEX": 88,
+        "RCL": 109,
+        "WPW": 78
+      }
+    },
+    {
+      "tl": 91,
+      "name": "HEW Advanced Assault Drone GAL-3000",
+      "requirements": {
+        "DEX": 91,
+        "RCL": 110,
+        "WPW": 79
+      }
+    },
+    {
+      "tl": 93,
+      "name": "REVENGE",
+      "requirements": {
+        "DEX": 93,
+        "RCL": 111,
+        "WPW": 80
+      },
+      "notes": "Tech Parts"
+    },
+    {
+      "tl": 95,
+      "name": "HEW Advanced Assault Drone PLC-1000",
+      "requirements": {
+        "DEX": 95,
+        "RCL": 112,
+        "WPW": 81
+      }
+    },
+    {
+      "tl": 98,
+      "name": "HEW Heavy Assault Drone FA-1000",
+      "requirements": {
+        "DEX": 98,
+        "RCL": 114,
+        "WPW": 82
+      }
+    },
+    {
+      "tl": 101,
+      "name": "HEW Advanced Battle Drone FC-1000",
+      "requirements": {
+        "DEX": 101,
+        "RCL": 115,
+        "WPW": 83
+      }
+    },
+    {
+      "tl": 105,
+      "name": "HEW Heavy Particlebeam Drone PB-4",
+      "requirements": {
+        "DEX": 105,
+        "RCL": 117,
+        "WPW": 85
+      }
+    },
+    {
+      "tl": 108,
+      "name": "HEW Advanced War Drone RK-1000",
+      "requirements": {
+        "DEX": 108,
+        "RCL": 119,
+        "WPW": 86
+      }
+    },
+    {
+      "tl": 112,
+      "name": "HEW Advanced Particlebeam Drone PB-20",
+      "requirements": {
+        "DEX": 112,
+        "RCL": 121,
+        "WPW": 88
+      }
+    },
+    {
+      "tl": 116,
+      "name": "PARTICLE NEMESIS",
+      "requirements": {
+        "DEX": 116,
+        "RCL": 123,
+        "WPW": 90
+      },
+      "notes": "Tech Parts"
+    },
+    {
+      "tl": 120,
+      "name": "MOSQUITO",
+      "requirements": {
+        "DEX": 120,
+        "RCL": 125,
+        "WPW": 91
+      },
+      "notes": "Tech Parts"
+    },
+    {
+      "tl": 120,
+      "name": "RAPTOR",
+      "requirements": {
+        "DEX": 120,
+        "RCL": 125,
+        "WPW": 91
+      },
+      "notes": "Tech Parts"
+    },
+    {
+      "tl": 122,
+      "name": "PUNISHER",
+      "requirements": {
+        "DEX": 122,
+        "RCL": 126,
+        "WPW": 92
+      },
+      "notes": "Tech Parts"
+    }
+  ],
+  "bones": {
+    "standard_bones": [
+      {
+        "tl": 9,
+        "name": "BioTech Headbone",
+        "requirements": {
+          "STR": 9
+        },
+        "modifiers": {
+          "FOR": 7,
+          "PRC": 5
+        }
+      },
+      {
+        "tl": 15,
+        "name": "BioTech Chest",
+        "requirements": {
+          "STR": 15
+        },
+        "modifiers": {
+          "FOR": 5,
+          "END": 5
+        }
+      },
+      {
+        "tl": 6,
+        "name": "BioTech Armenforcement",
+        "requirements": {
+          "STR": 6
+        },
+        "modifiers": {
+          "FOR": 3,
+          "M-C": 5
+        }
+      },
+      {
+        "tl": 12,
+        "name": "BioTech Legenforcement",
+        "requirements": {
+          "STR": 12
+        },
+        "modifiers": {
+          "FOR": 4,
+          "ATL": 5
+        }
+      },
+      {
+        "tl": 3,
+        "name": "BioTech Footenforcement",
+        "requirements": {
+          "STR": 3
+        },
+        "modifiers": {
+          "FOR": 2,
+          "AGL": 5
+        }
+      }
+    ],
+    "advanced_bones": [
+      {
+        "tl": 30,
+        "name": "BioTech Advanced Headbone",
+        "requirements": {
+          "STR": 30
+        },
+        "modifiers": {
+          "FOR": 13,
+          "PRC": 10
+        }
+      },
+      {
+        "tl": 36,
+        "name": "BioTech Advanced Chest",
+        "requirements": {
+          "STR": 36
+        },
+        "modifiers": {
+          "FOR": 8,
+          "END": 8
+        }
+      },
+      {
+        "tl": 27,
+        "name": "BioTech Advanced Armenforcement",
+        "requirements": {
+          "STR": 27
+        },
+        "modifiers": {
+          "FOR": 7,
+          "M-C": 8
+        }
+      },
+      {
+        "tl": 33,
+        "name": "BioTech Advanced Legenforcement",
+        "requirements": {
+          "STR": 33
+        },
+        "modifiers": {
+          "FOR": 8,
+          "ATL": 8
+        }
+      },
+      {
+        "tl": 24,
+        "name": "BioTech Advanced Footenforcement",
+        "requirements": {
+          "STR": 24
+        },
+        "modifiers": {
+          "FOR": 3,
+          "AGL": 8
+        }
+      }
+    ],
+    "antigamma_bones": [
+      {
+        "tl": 28,
+        "name": "BioTech Antigamma Headbone",
+        "requirements": {
+          "STR": 28
+        },
+        "modifiers": {
+          "XRR": 17,
+          "PRC": 10
+        }
+      },
+      {
+        "tl": 33,
+        "name": "BioTech Antigamma Chest",
+        "requirements": {
+          "STR": 33
+        },
+        "modifiers": {
+          "XRR": 10,
+          "END": 8
+        }
+      },
+      {
+        "tl": 25,
+        "name": "BioTech Antigamma Armenforcement",
+        "requirements": {
+          "STR": 25
+        },
+        "modifiers": {
+          "XRR": 9,
+          "M-C": 8
+        }
+      },
+      {
+        "tl": 31,
+        "name": "BioTech Antigamma Legenforcement",
+        "requirements": {
+          "STR": 31
+        },
+        "modifiers": {
+          "XRR": 10,
+          "ATL": 8
+        }
+      },
+      {
+        "tl": 23,
+        "name": "BioTech Antigamma Footenforcement",
+        "requirements": {
+          "STR": 23
+        },
+        "modifiers": {
+          "XRR": 4,
+          "AGL": 8
+        }
+      }
+    ],
+    "experimental_bones": [
+      {
+        "tl": 50,
+        "name": "BioTech Experimental Headbone",
+        "requirements": {
+          "STR": 50
+        },
+        "modifiers": {
+          "FOR": 20,
+          "PRC": 14
+        }
+      },
+      {
+        "tl": 54,
+        "name": "BioTech Experimental Chest",
+        "requirements": {
+          "STR": 54
+        },
+        "modifiers": {
+          "FOR": 13,
+          "END": 13
+        }
+      },
+      {
+        "tl": 48,
+        "name": "BioTech Experimental Armenforcement",
+        "requirements": {
+          "STR": 48
+        },
+        "modifiers": {
+          "FOR": 10,
+          "M-C": 15
+        }
+      },
+      {
+        "tl": 52,
+        "name": "BioTech Experimental Legenforcement",
+        "requirements": {
+          "STR": 52
+        },
+        "modifiers": {
+          "FOR": 13,
+          "ATL": 15
+        }
+      },
+      {
+        "tl": 46,
+        "name": "BioTech Experimental Footenforcement",
+        "requirements": {
+          "STR": 46
+        },
+        "modifiers": {
+          "FOR": 4,
+          "AGL": 14
+        }
+      }
+    ],
+    "bat_queen_bones": [
+      {
+        "tl": 80,
+        "name": "Bat Queen Chestenforcement",
+        "requirements": {
+          "STR": 50
+        },
+        "modifiers": {
+          "FOR": 20,
+          "END": 30
+        },
+        "notes": "Crystal Caves drop"
+      },
+      {
+        "tl": 75,
+        "name": "Bat Queen Armenforcement",
+        "requirements": {
+          "STR": 45
+        },
+        "modifiers": {
+          "FOR": 20,
+          "M-C": 40
+        },
+        "notes": "Crystal Caves drop"
+      }
+    ]
+  },
+  "eyes": [
+    {
+      "tl": 1,
+      "name": "BioTech Melee-Combateye 1",
+      "requirements": {
+        "STR": 1
+      },
+      "modifiers": {
+        "WEP": 3,
+        "M-C": 5
+      },
+      "negatives": {
+        "P-C": -3,
+        "R-C": -3
+      }
+    },
+    {
+      "tl": 2,
+      "name": "BioTech Cybereye 1",
+      "requirements": {
+        "DEX": 2
+      },
+      "modifiers": {
+        "WEP": 5
+      }
+    },
+    {
+      "tl": 6,
+      "name": "BioTech Pistol-Combateye 1",
+      "requirements": {
+        "DEX": 6
+      },
+      "modifiers": {
+        "WEP": 3,
+        "P-C": 5
+      },
+      "negatives": {
+        "M-C": -3,
+        "R-C": -3
+      }
+    },
+    {
+      "tl": 7,
+      "name": "BioTech Heavy-Combateye 1",
+      "requirements": {
+        "STR": 7
+      },
+      "modifiers": {
+        "H-C": 5,
+        "WEP": 3
+      },
+      "negatives": {
+        "R-C": -3,
+        "M-C": -3,
+        "P-C": -3
+      }
+    },
+    {
+      "tl": 7,
+      "name": "BioTech Rifle-Combateye 1",
+      "requirements": {
+        "DEX": 7
+      },
+      "modifiers": {
+        "WEP": 3,
+        "R-C": 5
+      },
+      "negatives": {
+        "M-C": -3,
+        "P-C": -3
+      }
+    },
+    {
+      "tl": 8,
+      "name": "BioTech Drone-Combat Eye 1",
+      "requirements": {
+        "DEX": 8
+      },
+      "modifiers": {
+        "WPW": 5,
+        "RCL": 3
+      },
+      "negatives": {
+        "R-C": -3,
+        "P-C": -3
+      }
+    },
+    {
+      "tl": 14,
+      "name": "BioTech Drone-Combat Eye 2",
+      "requirements": {
+        "DEX": 41
+      },
+      "modifiers": {
+        "WPW": 10,
+        "RCL": 5
+      },
+      "negatives": {
+        "R-C": -5,
+        "P-C": -5
+      }
+    },
+    {
+      "tl": 24,
+      "name": "BioTech Smart-Cybereye 1",
+      "requirements": {
+        "DEX": 24
+      },
+      "modifiers": {
+        "INT": 1,
+        "WEP": 4,
+        "T-C": 4
+      },
+      "negatives": {
+        "M-C": -4,
+        "H-C": -4
+      }
+    },
+    {
+      "tl": 26,
+      "name": "BioTech Melee-Combateye 2",
+      "requirements": {
+        "STR": 26
+      },
+      "modifiers": {
+        "WEP": 5,
+        "M-C": 10
+      },
+      "negatives": {
+        "P-C": -5,
+        "R-C": -5
+      }
+    },
+    {
+      "tl": 29,
+      "name": "BioTech Cybereye 2",
+      "requirements": {
+        "DEX": 29
+      },
+      "modifiers": {
+        "WEP": 8
+      }
+    },
+    {
+      "tl": 39,
+      "name": "BioTech Pistol-Combateye 2",
+      "requirements": {
+        "DEX": 39
+      },
+      "modifiers": {
+        "WEP": 5,
+        "P-C": 10
+      },
+      "negatives": {
+        "M-C": -5,
+        "R-C": -5
+      }
+    },
+    {
+      "tl": 40,
+      "name": "BioTech Heavy-Combateye 2",
+      "requirements": {
+        "STR": 40
+      },
+      "modifiers": {
+        "H-C": 10,
+        "WEP": 5
+      },
+      "negatives": {
+        "R-C": -5,
+        "M-C": -5,
+        "P-C": -5
+      }
+    },
+    {
+      "tl": 40,
+      "name": "BioTech Rifle-Combateye 2",
+      "requirements": {
+        "DEX": 40
+      },
+      "modifiers": {
+        "WEP": 5,
+        "R-C": 10
+      },
+      "negatives": {
+        "M-C": -5,
+        "P-C": -5
+      }
+    },
+    {
+      "tl": 50,
+      "name": "DOY Material-Analyser",
+      "requirements": {
+        "DEX": 1
+      },
+      "modifiers": {
+        "REC": 10
+      }
+    },
+    {
+      "tl": 50,
+      "name": "DOY Retina-Repair-Coordinator",
+      "requirements": {
+        "DEX": 1
+      },
+      "modifiers": {
+        "REP": 10
+      }
+    },
+    {
+      "tl": 50,
+      "name": "DOY Vehicle-Coordination-Linkage",
+      "requirements": {
+        "DEX": 1
+      },
+      "modifiers": {
+        "VHC": 10
+      }
+    },
+    {
+      "tl": 51,
+      "name": "BioTech Melee-Combateye 3",
+      "requirements": {
+        "STR": 51
+      },
+      "modifiers": {
+        "WEP": 10,
+        "M-C": 15
+      },
+      "negatives": {
+        "P-C": -10,
+        "R-C": -10
+      }
+    },
+    {
+      "tl": 51,
+      "name": "BioTech Smart-Cybereye 2",
+      "requirements": {
+        "DEX": 51
+      },
+      "modifiers": {
+        "INT": 2,
+        "WEP": 8,
+        "T-C": 8
+      },
+      "negatives": {
+        "M-C": -8,
+        "H-C": -8
+      }
+    },
+    {
+      "tl": 67,
+      "name": "BioTech Smart-Cybereye 3",
+      "requirements": {
+        "DEX": 67
+      },
+      "modifiers": {
+        "INT": 3,
+        "WEP": 12,
+        "T-C": 12
+      },
+      "negatives": {
+        "M-C": -12,
+        "H-C": -12
+      }
+    },
+    {
+      "tl": 69,
+      "name": "BioTech Pistol-Combateye 3",
+      "requirements": {
+        "DEX": 69
+      },
+      "modifiers": {
+        "WEP": 10,
+        "P-C": 15
+      },
+      "negatives": {
+        "M-C": -10,
+        "R-C": -10
+      }
+    },
+    {
+      "tl": 70,
+      "name": "BioTech Heavy-Combateye 3",
+      "requirements": {
+        "STR": 70
+      },
+      "modifiers": {
+        "H-C": 15,
+        "WEP": 10
+      },
+      "negatives": {
+        "R-C": -10,
+        "M-C": -10,
+        "P-C": -10
+      }
+    },
+    {
+      "tl": 70,
+      "name": "BioTech Rifle-Combateye 3",
+      "requirements": {
+        "DEX": 70
+      },
+      "modifiers": {
+        "WEP": 10,
+        "R-C": 15
+      },
+      "negatives": {
+        "M-C": -10,
+        "P-C": -10
+      }
+    },
+    {
+      "tl": 71,
+      "name": "BioTech Drone-Combat Eye 3",
+      "requirements": {
+        "DEX": 71
+      },
+      "modifiers": {
+        "WPW": 15,
+        "RCL": 10
+      },
+      "negatives": {
+        "R-C": -10,
+        "P-C": -10
+      }
+    },
+    {
+      "tl": 76,
+      "name": "BioTech Smart-Cybereye 4",
+      "requirements": {
+        "DEX": 76
+      },
+      "modifiers": {
+        "INT": 4,
+        "WEP": 16,
+        "T-C": 16
+      },
+      "negatives": {
+        "M-C": -16,
+        "H-C": -16
+      }
+    }
+  ],
+  "backbones": [
+    {
+      "tl": 3,
+      "name": "BioTech Dexterity-Booster 1",
+      "requirements": {
+        "DEX": 3
+      },
+      "modifiers": {
+        "DEX": 1
+      },
+      "negatives": {
+        "STR": -1
+      }
+    },
+    {
+      "tl": 9,
+      "name": "BioTech Strength-Booster 1",
+      "requirements": {
+        "STR": 9
+      },
+      "modifiers": {
+        "STR": 1
+      },
+      "negatives": {
+        "DEX": -1
+      }
+    },
+    {
+      "tl": 22,
+      "name": "BioTech Hardenbackbone 1",
+      "requirements": {
+        "STR": 22
+      },
+      "modifiers": {
+        "STR": 1,
+        "TRA": 3,
+        "H-C": 3
+      },
+      "negatives": {
+        "DEX": -1,
+        "AGL": -5
+      }
+    },
+    {
+      "tl": 25,
+      "name": "BioTech Advanced Nerves 1",
+      "requirements": {
+        "INT": 25
+      },
+      "modifiers": {
+        "INT": 1,
+        "HCK": 3,
+        "RES": 5
+      },
+      "negatives": {
+        "STR": -1,
+        "TRA": -5
+      }
+    },
+    {
+      "tl": 27,
+      "name": "BioTech Reflexbooster 1",
+      "requirements": {
+        "DEX": 27
+      },
+      "modifiers": {
+        "DEX": 1,
+        "AGL": 3,
+        "ATL": 1
+      },
+      "negatives": {
+        "INT": -1,
+        "WEP": -3
+      }
+    },
+    {
+      "tl": 34,
+      "name": "BioTech Strength-Booster 2",
+      "requirements": {
+        "STR": 34
+      },
+      "modifiers": {
+        "STR": 3
+      },
+      "negatives": {
+        "DEX": -2
+      }
+    },
+    {
+      "tl": 35,
+      "name": "BioTech Dexterity-Booster 2",
+      "requirements": {
+        "DEX": 35
+      },
+      "modifiers": {
+        "DEX": 3
+      },
+      "negatives": {
+        "STR": -2
+      }
+    },
+    {
+      "tl": 44,
+      "name": "BioTech Experimental-Reflexbooster 3",
+      "requirements": {
+        "DEX": 44
+      },
+      "modifiers": {
+        "DEX": 3,
+        "AGL": 10,
+        "END": 5
+      },
+      "negatives": {
+        "INT": -1,
+        "WEP": -10
+      }
+    },
+    {
+      "tl": 45,
+      "name": "BioTech Reflexbooster 2",
+      "requirements": {
+        "DEX": 45
+      },
+      "modifiers": {
+        "DEX": 2,
+        "AGL": 5,
+        "ATL": 2
+      },
+      "negatives": {
+        "INT": -1,
+        "WEP": -5
+      }
+    },
+    {
+      "tl": 47,
+      "name": "BioTech Hardenbackbone 2",
+      "requirements": {
+        "STR": 47
+      },
+      "modifiers": {
+        "STR": 3,
+        "TRA": 5,
+        "H-C": 5
+      },
+      "negatives": {
+        "DEX": -2,
+        "AGL": -8
+      }
+    },
+    {
+      "tl": 52,
+      "name": "BioTech Advanced Nerves 2",
+      "requirements": {
+        "INT": 52
+      },
+      "modifiers": {
+        "INT": 3,
+        "HCK": 5,
+        "RES": 10
+      },
+      "negatives": {
+        "STR": -2,
+        "TRA": -8
+      }
+    },
+    {
+      "tl": 59,
+      "name": "BioTech Strength-Booster 3",
+      "requirements": {
+        "STR": 59
+      },
+      "modifiers": {
+        "STR": 5
+      },
+      "negatives": {
+        "DEX": -3
+      }
+    },
+    {
+      "tl": 60,
+      "name": "BioTech Reflexbooster 3",
+      "requirements": {
+        "DEX": 60
+      },
+      "modifiers": {
+        "DEX": 3,
+        "AGL": 10,
+        "ATL": 3
+      },
+      "negatives": {
+        "INT": -2,
+        "WEP": -8
+      }
+    },
+    {
+      "tl": 64,
+      "name": "BioTech Dexterity-Booster 3",
+      "requirements": {
+        "DEX": 64
+      },
+      "modifiers": {
+        "DEX": 5
+      },
+      "negatives": {
+        "STR": -3
+      }
+    },
+    {
+      "tl": 72,
+      "name": "BioTech Hardenbackbone 3",
+      "requirements": {
+        "STR": 72
+      },
+      "modifiers": {
+        "STR": 5,
+        "TRA": 8,
+        "H-C": 8
+      },
+      "negatives": {
+        "DEX": -3,
+        "AGL": -10
+      }
+    },
+    {
+      "tl": 76,
+      "name": "BioTech Experimental-Reflexbooster 4",
+      "requirements": {
+        "DEX": 76
+      },
+      "modifiers": {
+        "DEX": 5,
+        "AGL": 15,
+        "END": 8
+      },
+      "negatives": {
+        "INT": -2,
+        "WEP": -15
+      }
+    },
+    {
+      "tl": 77,
+      "name": "BioTech Reflexbooster 4",
+      "requirements": {
+        "DEX": 77
+      },
+      "modifiers": {
+        "DEX": 4,
+        "AGL": 15,
+        "ATL": 5
+      },
+      "negatives": {
+        "INT": -3,
+        "WEP": -10
+      }
+    },
+    {
+      "tl": 80,
+      "name": "BioTech Advanced Nerves 3",
+      "requirements": {
+        "INT": 80
+      },
+      "modifiers": {
+        "INT": 5,
+        "HCK": 8,
+        "RES": 15
+      },
+      "negatives": {
+        "STR": -3,
+        "TRA": -10
+      }
+    }
+  ],
+  "hearts": [
+    {
+      "tl": 7,
+      "name": "BioTech Cyber-Heart 1",
+      "requirements": {
+        "CON": 7
+      },
+      "modifiers": {
+        "CON": 3
+      },
+      "negatives": {
+        "DEX": -1
+      }
+    },
+    {
+      "tl": 11,
+      "name": "BioTech Strengthen-Heart 1",
+      "requirements": {
+        "CON": 11
+      },
+      "modifiers": {
+        "CON": 1,
+        "HLT": 5
+      },
+      "negatives": {
+        "POR": -8
+      }
+    },
+    {
+      "tl": 12,
+      "name": "BioTech Advanced-Heart 1",
+      "requirements": {
+        "CON": 12
+      },
+      "modifiers": {
+        "CON": 1,
+        "END": 5
+      },
+      "negatives": {
+        "POR": -8
+      }
+    },
+    {
+      "tl": 16,
+      "name": "BioTech Filter-Heart 1",
+      "requirements": {
+        "CON": 16
+      },
+      "modifiers": {
+        "POR": 10,
+        "XRR": 8
+      },
+      "negatives": {
+        "CON": -3
+      }
+    },
+    {
+      "tl": 26,
+      "name": "BioTech Experimental-Heart 1",
+      "requirements": {
+        "CON": 26
+      },
+      "modifiers": {
+        "CON": 3,
+        "HLT": 10,
+        "END": 10
+      },
+      "negatives": {
+        "POR": -10,
+        "XRR": -5
+      }
+    },
+    {
+      "tl": 35,
+      "name": "BioTech Cyber-Heart 2",
+      "requirements": {
+        "CON": 35
+      },
+      "modifiers": {
+        "CON": 5
+      },
+      "negatives": {
+        "DEX": -2
+      }
+    },
+    {
+      "tl": 39,
+      "name": "BioTech Strengthen-Heart 2",
+      "requirements": {
+        "CON": 39
+      },
+      "modifiers": {
+        "CON": 3,
+        "HLT": 10
+      },
+      "negatives": {
+        "POR": -15
+      }
+    },
+    {
+      "tl": 40,
+      "name": "BioTech Advanced-Heart 2",
+      "requirements": {
+        "CON": 40
+      },
+      "modifiers": {
+        "CON": 3,
+        "END": 10
+      },
+      "negatives": {
+        "POR": -15
+      }
+    },
+    {
+      "tl": 43,
+      "name": "BioTech Filter-Heart 2",
+      "requirements": {
+        "CON": 43
+      },
+      "modifiers": {
+        "POR": 15,
+        "XRR": 10
+      },
+      "negatives": {
+        "CON": -5
+      }
+    },
+    {
+      "tl": 53,
+      "name": "BioTech Experimental-Heart 2",
+      "requirements": {
+        "CON": 53
+      },
+      "modifiers": {
+        "CON": 5,
+        "HLT": 15,
+        "END": 15
+      },
+      "negatives": {
+        "POR": -15,
+        "XRR": -10
+      }
+    }
+  ],
+  "gloves": [
+    {
+      "tl": 100,
+      "name": "Constructor Machina Glove",
+      "requirements": {
+        "INT": 60
+      },
+      "modifiers": {
+        "DEX": 5,
+        "CST": 15,
+        "TRA": 10
+      },
+      "negatives": {
+        "P-C": -100,
+        "R-C": -100,
+        "RCL": -100,
+        "M-C": -100,
+        "H-C": -100
+      },
+      "notes": "Mission: Machina Glove"
+    },
+    {
+      "tl": 100,
+      "name": "Implanter Machina Glove",
+      "requirements": {
+        "INT": 60
+      },
+      "modifiers": {
+        "INT": 5,
+        "IMP": 15,
+        "TRA": 10
+      },
+      "negatives": {
+        "P-C": -100,
+        "R-C": -100,
+        "RCL": -100,
+        "M-C": -100,
+        "H-C": -100
+      },
+      "notes": "Mission: Machina Glove"
+    },
+    {
+      "tl": 100,
+      "name": "Recycler Machina Glove",
+      "requirements": {
+        "DEX": 60
+      },
+      "modifiers": {
+        "DEX": 5,
+        "REC": 15,
+        "TRA": 10
+      },
+      "negatives": {
+        "P-C": -100,
+        "R-C": -100,
+        "RCL": -100,
+        "M-C": -100,
+        "H-C": -100
+      },
+      "notes": "Mission: Machina Glove"
+    },
+    {
+      "tl": 100,
+      "name": "Repairer Machina Glove",
+      "requirements": {
+        "DEX": 60
+      },
+      "modifiers": {
+        "DEX": 5,
+        "REP": 15,
+        "TRA": 10
+      },
+      "negatives": {
+        "P-C": -100,
+        "R-C": -100,
+        "RCL": -100,
+        "M-C": -100,
+        "H-C": -100
+      },
+      "notes": "Mission: Machina Glove"
+    },
+    {
+      "tl": 100,
+      "name": "Researcher Machina Glove",
+      "requirements": {
+        "INT": 60
+      },
+      "modifiers": {
+        "INT": 5,
+        "RES": 15,
+        "TRA": 10
+      },
+      "negatives": {
+        "P-C": -100,
+        "R-C": -100,
+        "RCL": -100,
+        "M-C": -100,
+        "H-C": -100
+      },
+      "notes": "Mission: Machina Glove"
+    }
+  ],
+  "brain_chips": [
+    {
+      "tl": 4,
+      "name": "Crahn PSI-Controller 1",
+      "requirements": {
+        "PSI": 4
+      },
+      "modifiers": {
+        "PSU": 5
+      },
+      "negatives": {
+        "T-C": -2,
+        "HCK": -2
+      }
+    },
+    {
+      "tl": 5,
+      "name": "BioTech Melee-Experiencememory 1",
+      "requirements": {
+        "STR": 5
+      },
+      "modifiers": {
+        "WEP": 5,
+        "M-C": 5
+      },
+      "negatives": {
+        "P-C": -3,
+        "R-C": -3,
+        "T-C": -3
+      }
+    },
+    {
+      "tl": 6,
+      "name": "BioTech Targetingcomputer 1",
+      "requirements": {
+        "DEX": 6
+      },
+      "modifiers": {
+        "WEP": 5,
+        "P-C": 5
+      },
+      "negatives": {
+        "M-C": -5
+      }
+    },
+    {
+      "tl": 8,
+      "name": "Crahn Defensiv-PSI-Field 1",
+      "requirements": {
+        "PSI": 8
+      },
+      "modifiers": {
+        "PSR": 7
+      },
+      "negatives": {
+        "PPU": -3,
+        "APU": -3,
+        "MST": -3
+      }
+    },
+    {
+      "tl": 10,
+      "name": "BioTech Distance-Weapon-CPU 1",
+      "requirements": {
+        "DEX": 10
+      },
+      "modifiers": {
+        "WEP": 5,
+        "P-C": 3,
+        "R-C": 3,
+        "T-C": 3
+      },
+      "negatives": {
+        "M-C": -5
+      }
+    },
+    {
+      "tl": 10,
+      "name": "BioTech Drone Distance Interface 1",
+      "requirements": {
+        "DEX": 10
+      },
+      "modifiers": {
+        "DEX": 1,
+        "WPW": 3
+      },
+      "negatives": {
+        "WEP": -5
+      }
+    },
+    {
+      "tl": 10,
+      "name": "BioTech Neural-Advancement 1",
+      "requirements": {
+        "INT": 10
+      },
+      "modifiers": {
+        "INT": 1
+      }
+    },
+    {
+      "tl": 12,
+      "name": "Crahn PSI-Resistor 1",
+      "requirements": {
+        "PSI": 12
+      },
+      "modifiers": {
+        "PSR": 5,
+        "WPW": 5
+      },
+      "negatives": {
+        "PPU": -5
+      }
+    },
+    {
+      "tl": 15,
+      "name": "BioTech Motoric Chip 1",
+      "requirements": {
+        "DEX": 15
+      },
+      "modifiers": {
+        "DEX": 1
+      }
+    },
+    {
+      "tl": 16,
+      "name": "Crahn PSI-Attack-Chip 1",
+      "requirements": {
+        "PSI": 16
+      },
+      "modifiers": {
+        "PSU": 5,
+        "APU": 5,
+        "PSI": 1
+      },
+      "negatives": {
+        "PPU": -5
+      }
+    },
+    {
+      "tl": 17,
+      "name": "Crahn Defensiv-PSI-Processor 1",
+      "requirements": {
+        "PSI": 17
+      },
+      "modifiers": {
+        "PSU": 5,
+        "PPU": 5,
+        "PSI": 1
+      },
+      "negatives": {
+        "APU": -5
+      }
+    },
+    {
+      "tl": 18,
+      "name": "BioTech Berserk-Chip 1",
+      "requirements": {
+        "STR": 18
+      },
+      "modifiers": {
+        "STR": 1,
+        "M-C": 5
+      },
+      "negatives": {
+        "INT": -1,
+        "BRT": -3
+      }
+    },
+    {
+      "tl": 19,
+      "name": "BioTech Balanceadvancer 1",
+      "requirements": {
+        "DEX": 19
+      },
+      "modifiers": {
+        "DEX": 1,
+        "AGL": 5
+      },
+      "negatives": {
+        "STR": -1,
+        "M-C": -3
+      }
+    },
+    {
+      "tl": 19,
+      "name": "BioTech Construction Chip 1",
+      "requirements": {
+        "INT": 19
+      },
+      "modifiers": {
+        "INT": 1,
+        "CST": 5,
+        "IMP": 4
+      },
+      "negatives": {
+        "RES": -5
+      }
+    },
+    {
+      "tl": 21,
+      "name": "BioTech Advanced Movement Controller 1",
+      "requirements": {
+        "CON": 21
+      },
+      "modifiers": {
+        "CON": 1,
+        "ATL": 5,
+        "END": 5
+      },
+      "negatives": {
+        "INT": -1,
+        "DEX": -1
+      }
+    },
+    {
+      "tl": 21,
+      "name": "Crahn PSI-Memory-Chip 1",
+      "requirements": {
+        "PSI": 21
+      },
+      "modifiers": {
+        "PSI": 1
+      }
+    },
+    {
+      "tl": 23,
+      "name": "BioTech Hacking CPU 1",
+      "requirements": {
+        "INT": 23
+      },
+      "modifiers": {
+        "INT": 1,
+        "HCK": 5
+      },
+      "negatives": {
+        "PSI": -1,
+        "PPW": -3
+      }
+    },
+    {
+      "tl": 23,
+      "name": "BioTech Mindcontrol CPU 1",
+      "requirements": {
+        "DEX": 23
+      },
+      "modifiers": {
+        "DEX": 1,
+        "RCL": 5,
+        "WPW": 3,
+        "TRA": 2
+      },
+      "negatives": {
+        "WEP": -10
+      }
+    },
+    {
+      "tl": 23,
+      "name": "BioTech Vehicleinterface 1",
+      "requirements": {
+        "DEX": 23
+      },
+      "modifiers": {
+        "DEX": 1,
+        "VHC": 5,
+        "REP": 3
+      },
+      "negatives": {
+        "CON": -1,
+        "ATL": -5
+      }
+    },
+    {
+      "tl": 25,
+      "name": "BioTech Experimental-MindControl CPU 1",
+      "requirements": {
+        "DEX": 25
+      },
+      "modifiers": {
+        "RCL": 3,
+        "WPW": 3,
+        "INT": 1,
+        "DEX": 1
+      },
+      "negatives": {
+        "WEP": -5,
+        "STR": -1
+      }
+    },
+    {
+      "tl": 25,
+      "name": "Crahn Experimental-PSI-Controller 1",
+      "requirements": {
+        "PSI": 25
+      },
+      "modifiers": {
+        "PSI": 1,
+        "PPW": 5,
+        "PSU": 5
+      },
+      "negatives": {
+        "STR": -1,
+        "FOR": -5
+      }
+    },
+    {
+      "tl": 29,
+      "name": "Crahn PSI-Controller 2",
+      "requirements": {
+        "PSI": 29
+      },
+      "modifiers": {
+        "PSU": 10
+      },
+      "negatives": {
+        "T-C": -5,
+        "HCK": -5
+      }
+    },
+    {
+      "tl": 30,
+      "name": "BioTech Melee-Experiencememory 2",
+      "requirements": {
+        "STR": 30
+      },
+      "modifiers": {
+        "WEP": 10,
+        "M-C": 10
+      },
+      "negatives": {
+        "P-C": -5,
+        "R-C": -5,
+        "T-C": -5
+      }
+    },
+    {
+      "tl": 31,
+      "name": "BioTech Experimental Balisticweaponchip 1",
+      "requirements": {
+        "DEX": 31
+      },
+      "modifiers": {
+        "INT": 1,
+        "WEP": 5,
+        "DEX": 1,
+        "P-C": 2,
+        "R-C": 2
+      },
+      "negatives": {
+        "STR": -1,
+        "H-C": -5
+      }
+    },
+    {
+      "tl": 32,
+      "name": "BioTech Balanceadvancer 2",
+      "requirements": {
+        "DEX": 32
+      },
+      "modifiers": {
+        "DEX": 3,
+        "AGL": 10
+      },
+      "negatives": {
+        "STR": -2,
+        "M-C": -5
+      }
+    },
+    {
+      "tl": 33,
+      "name": "BioTech Targetingcomputer 2",
+      "requirements": {
+        "DEX": 33
+      },
+      "modifiers": {
+        "WEP": 10,
+        "R-C": 5
+      },
+      "negatives": {
+        "M-C": -10
+      }
+    },
+    {
+      "tl": 33,
+      "name": "Crahn Defensiv-PSI-Field 2",
+      "requirements": {
+        "PSI": 33
+      },
+      "modifiers": {
+        "PSR": 10
+      },
+      "negatives": {
+        "PPU": -5,
+        "APU": -5,
+        "MST": -5
+      }
+    },
+    {
+      "tl": 36,
+      "name": "BioTech Motoric Chip 2",
+      "requirements": {
+        "DEX": 36
+      },
+      "modifiers": {
+        "DEX": 3
+      }
+    },
+    {
+      "tl": 37,
+      "name": "BioTech Distance-Weapon-CPU 2",
+      "requirements": {
+        "DEX": 37
+      },
+      "modifiers": {
+        "WEP": 10,
+        "P-C": 5,
+        "R-C": 5,
+        "T-C": 5
+      },
+      "negatives": {
+        "M-C": -15
+      }
+    },
+    {
+      "tl": 37,
+      "name": "BioTech Drone Distance Interface 2",
+      "requirements": {
+        "DEX": 37
+      },
+      "modifiers": {
+        "DEX": 2,
+        "WPW": 5
+      },
+      "negatives": {
+        "WEP": -10
+      }
+    },
+    {
+      "tl": 37,
+      "name": "Crahn Defensiv-PSI-Processor 3",
+      "requirements": {
+        "PSI": 67
+      },
+      "modifiers": {
+        "PSU": 15,
+        "PPU": 15,
+        "PSI": 3
+      },
+      "negatives": {
+        "APU": -20
+      }
+    },
+    {
+      "tl": 37,
+      "name": "Crahn PSI-Resistor 2",
+      "requirements": {
+        "PSI": 37
+      },
+      "modifiers": {
+        "PSR": 10,
+        "WPW": 10
+      },
+      "negatives": {
+        "PPU": -15
+      }
+    },
+    {
+      "tl": 41,
+      "name": "BioTech Neural-Advancement 2",
+      "requirements": {
+        "INT": 41
+      },
+      "modifiers": {
+        "INT": 3
+      }
+    },
+    {
+      "tl": 41,
+      "name": "Crahn PSI-Attack-Chip 2",
+      "requirements": {
+        "PSI": 41
+      },
+      "modifiers": {
+        "PSU": 10,
+        "APU": 10,
+        "PSI": 2
+      },
+      "negatives": {
+        "PPU": -15
+      }
+    },
+    {
+      "tl": 42,
+      "name": "Crahn Defensiv-PSI-Processor 2",
+      "requirements": {
+        "PSI": 42
+      },
+      "modifiers": {
+        "PSU": 10,
+        "PPU": 10,
+        "PSI": 2
+      },
+      "negatives": {
+        "APU": -15
+      }
+    },
+    {
+      "tl": 43,
+      "name": "BioTech Berserk-Chip 2",
+      "requirements": {
+        "STR": 43
+      },
+      "modifiers": {
+        "STR": 3,
+        "M-C": 10
+      },
+      "negatives": {
+        "INT": -2,
+        "BRT": -5
+      }
+    },
+    {
+      "tl": 46,
+      "name": "BioTech Construction Chip 2",
+      "requirements": {
+        "INT": 46
+      },
+      "modifiers": {
+        "INT": 3,
+        "CST": 10,
+        "IMP": 8
+      },
+      "negatives": {
+        "RES": -10
+      }
+    },
+    {
+      "tl": 46,
+      "name": "Crahn PSI-Memory-Chip 2",
+      "requirements": {
+        "PSI": 46
+      },
+      "modifiers": {
+        "PSI": 3
+      }
+    },
+    {
+      "tl": 47,
+      "name": "BioTech Advanced Movement Controller 2",
+      "requirements": {
+        "CON": 47
+      },
+      "modifiers": {
+        "CON": 3,
+        "ATL": 10,
+        "END": 10
+      },
+      "negatives": {
+        "INT": -2,
+        "DEX": -2
+      }
+    },
+    {
+      "tl": 49,
+      "name": "BioTech Vehicleinterface 2",
+      "requirements": {
+        "DEX": 49
+      },
+      "modifiers": {
+        "DEX": 3,
+        "VHC": 10,
+        "REP": 5
+      },
+      "negatives": {
+        "CON": -2,
+        "ATL": -10
+      }
+    },
+    {
+      "tl": 50,
+      "name": "BioTech Hacking CPU 2",
+      "requirements": {
+        "INT": 50
+      },
+      "modifiers": {
+        "INT": 3,
+        "HCK": 10
+      },
+      "negatives": {
+        "PSI": -2,
+        "PPW": -5
+      }
+    },
+    {
+      "tl": 50,
+      "name": "BioTech Mindcontrol CPU 2",
+      "requirements": {
+        "DEX": 50
+      },
+      "modifiers": {
+        "DEX": 3,
+        "RCL": 10,
+        "WPW": 5,
+        "TRA": 4
+      },
+      "negatives": {
+        "WEP": -15
+      }
+    },
+    {
+      "tl": 50,
+      "name": "Crahn Experimental-PSI-Controller 2",
+      "requirements": {
+        "PSI": 50
+      },
+      "modifiers": {
+        "PSI": 3,
+        "PPW": 10,
+        "PSU": 10
+      },
+      "negatives": {
+        "STR": -3,
+        "FOR": -15
+      }
+    },
+    {
+      "tl": 52,
+      "name": "BioTech Balanceadvancer 3",
+      "requirements": {
+        "DEX": 52
+      },
+      "modifiers": {
+        "DEX": 5,
+        "AGL": 15
+      },
+      "negatives": {
+        "STR": -3,
+        "M-C": -8
+      }
+    },
+    {
+      "tl": 53,
+      "name": "BioTech Motoric Chip 3",
+      "requirements": {
+        "DEX": 53
+      },
+      "modifiers": {
+        "DEX": 5
+      }
+    },
+    {
+      "tl": 54,
+      "name": "Crahn PSI-Controller 3",
+      "requirements": {
+        "PSI": 54
+      },
+      "modifiers": {
+        "PSU": 15
+      },
+      "negatives": {
+        "T-C": -10,
+        "HCK": -10
+      }
+    },
+    {
+      "tl": 55,
+      "name": "BioTech Melee-Experiencememory 3",
+      "requirements": {
+        "STR": 55
+      },
+      "modifiers": {
+        "WEP": 15,
+        "M-C": 15
+      },
+      "negatives": {
+        "P-C": -8,
+        "R-C": -8,
+        "T-C": -8
+      }
+    },
+    {
+      "tl": 57,
+      "name": "BioTech Vehicleinterface 3",
+      "requirements": {
+        "DEX": 57
+      },
+      "modifiers": {
+        "DEX": 5,
+        "VHC": 15,
+        "REP": 8
+      },
+      "negatives": {
+        "CON": -3,
+        "ATL": -15
+      }
+    },
+    {
+      "tl": 58,
+      "name": "Crahn Defensiv-PSI-Field 3",
+      "requirements": {
+        "PSI": 58
+      },
+      "modifiers": {
+        "PSR": 14
+      },
+      "negatives": {
+        "PPU": -7,
+        "APU": -7,
+        "MST": -7
+      }
+    },
+    {
+      "tl": 60,
+      "name": "DoY Bloodlust Kamikaze Chip",
+      "requirements": {
+        "P-C": 40
+      },
+      "modifiers": {
+        "WEP": 30,
+        "T-C": 15,
+        "AGL": 15,
+        "ATL": 15
+      },
+      "negatives": {
+        "INT": -30,
+        "PRC": -100,
+        "ENR": -100
+      }
+    },
+    {
+      "tl": 60,
+      "name": "DoY Frenzy Kamikaze Chip",
+      "requirements": {
+        "R-C": 40
+      },
+      "modifiers": {
+        "WEP": 30,
+        "T-C": 15,
+        "AGL": 15,
+        "ATL": 15
+      },
+      "negatives": {
+        "INT": -30,
+        "PRC": -100,
+        "ENR": -100
+      }
+    },
+    {
+      "tl": 60,
+      "name": "DoY Killing Spree Kamikaze Chip",
+      "requirements": {
+        "M-C": 40,
+        "H-C": 40
+      },
+      "modifiers": {
+        "WEP": 30,
+        "T-C": 15,
+        "ATL": 15
+      },
+      "negatives": {
+        "INT": -15,
+        "PRC": -200,
+        "ENR": -100
+      }
+    },
+    {
+      "tl": 60,
+      "name": "DoY Psycho Kamikaze Chip",
+      "requirements": {
+        "APU": 40
+      },
+      "modifiers": {
+        "PPW": 30,
+        "MST": 15,
+        "AGL": 15,
+        "ATL": 15
+      },
+      "negatives": {
+        "PPU": -40,
+        "PRC": -100,
+        "ENR": -200
+      }
+    },
+    {
+      "tl": 61,
+      "name": "BioTech Experimental Balisticweaponchip 2",
+      "requirements": {
+        "DEX": 61
+      },
+      "modifiers": {
+        "INT": 2,
+        "WEP": 10,
+        "DEX": 2,
+        "P-C": 3,
+        "R-C": 3
+      },
+      "negatives": {
+        "STR": -2,
+        "H-C": -10
+      }
+    },
+    {
+      "tl": 61,
+      "name": "BioTech Experimental-MindControl CPU 2",
+      "requirements": {
+        "DEX": 61
+      },
+      "modifiers": {
+        "RCL": 5,
+        "WPW": 5,
+        "INT": 2,
+        "DEX": 2
+      },
+      "negatives": {
+        "WEP": -10,
+        "STR": -2
+      }
+    },
+    {
+      "tl": 61,
+      "name": "BioTech Targetingcomputer 3",
+      "requirements": {
+        "DEX": 61
+      },
+      "modifiers": {
+        "WEP": 15,
+        "T-C": 5
+      },
+      "negatives": {
+        "M-C": -15
+      }
+    },
+    {
+      "tl": 62,
+      "name": "Crahn PSI-Resistor 3",
+      "requirements": {
+        "PSI": 62
+      },
+      "modifiers": {
+        "PSR": 15,
+        "WPW": 15
+      },
+      "negatives": {
+        "PPU": -20
+      }
+    },
+    {
+      "tl": 65,
+      "name": "BioTech Distance-Weapon-CPU 3",
+      "requirements": {
+        "DEX": 65
+      },
+      "modifiers": {
+        "WEP": 15,
+        "P-C": 8,
+        "R-C": 8,
+        "T-C": 8
+      },
+      "negatives": {
+        "M-C": -20
+      }
+    },
+    {
+      "tl": 65,
+      "name": "BioTech Drone Distance Interface 3",
+      "requirements": {
+        "DEX": 65
+      },
+      "modifiers": {
+        "DEX": 3,
+        "WPW": 10
+      },
+      "negatives": {
+        "WEP": -15
+      }
+    },
+    {
+      "tl": 66,
+      "name": "Crahn PSI-Attack-Chip 3",
+      "requirements": {
+        "PSI": 66
+      },
+      "modifiers": {
+        "PSU": 15,
+        "APU": 15,
+        "PSI": 3
+      },
+      "negatives": {
+        "PPU": -20
+      }
+    },
+    {
+      "tl": 68,
+      "name": "BioTech Berserk-Chip 3",
+      "requirements": {
+        "STR": 68
+      },
+      "modifiers": {
+        "STR": 5,
+        "M-C": 15
+      },
+      "negatives": {
+        "INT": -3,
+        "BRT": -8
+      }
+    },
+    {
+      "tl": 69,
+      "name": "BioTech Neural-Advancement 3",
+      "requirements": {
+        "INT": 69
+      },
+      "modifiers": {
+        "INT": 5
+      }
+    },
+    {
+      "tl": 70,
+      "name": "BioTech Advanced Movement Controller 3",
+      "requirements": {
+        "CON": 70
+      },
+      "modifiers": {
+        "CON": 5,
+        "ATL": 15,
+        "END": 15
+      },
+      "negatives": {
+        "INT": -3,
+        "DEX": -3
+      }
+    },
+    {
+      "tl": 71,
+      "name": "Crahn PSI-Memory-Chip 3",
+      "requirements": {
+        "PSI": 71
+      },
+      "modifiers": {
+        "PSI": 5
+      }
+    },
+    {
+      "tl": 74,
+      "name": "BioTech Construction Chip 3",
+      "requirements": {
+        "INT": 74
+      },
+      "modifiers": {
+        "INT": 5,
+        "CST": 15,
+        "IMP": 12
+      },
+      "negatives": {
+        "RES": -15
+      }
+    },
+    {
+      "tl": 74,
+      "name": "BioTech Experimental Balisticweaponchip 3",
+      "requirements": {
+        "DEX": 74
+      },
+      "modifiers": {
+        "INT": 3,
+        "WEP": 15,
+        "DEX": 3,
+        "P-C": 5,
+        "R-C": 5
+      },
+      "negatives": {
+        "STR": -3,
+        "H-C": -15
+      }
+    },
+    {
+      "tl": 75,
+      "name": "Crahn Experimental-PSI-Controller 3",
+      "requirements": {
+        "PSI": 75
+      },
+      "modifiers": {
+        "PSI": 5,
+        "PPW": 15,
+        "PSU": 15
+      },
+      "negatives": {
+        "STR": -5,
+        "FOR": -20
+      }
+    },
+    {
+      "tl": 76,
+      "name": "BioTech Experimental-MindControl CPU 3",
+      "requirements": {
+        "DEX": 76
+      },
+      "modifiers": {
+        "RCL": 8,
+        "WPW": 8,
+        "INT": 3,
+        "DEX": 3
+      },
+      "negatives": {
+        "WEP": -15,
+        "STR": -3
+      }
+    },
+    {
+      "tl": 78,
+      "name": "BioTech Hacking CPU 3",
+      "requirements": {
+        "INT": 78
+      },
+      "modifiers": {
+        "INT": 5,
+        "HCK": 15
+      },
+      "negatives": {
+        "PSI": -3,
+        "PPW": -8
+      }
+    },
+    {
+      "tl": 78,
+      "name": "BioTech Mindcontrol CPU 3",
+      "requirements": {
+        "DEX": 78
+      },
+      "modifiers": {
+        "DEX": 5,
+        "RCL": 15,
+        "WPW": 8,
+        "TRA": 6
+      },
+      "negatives": {
+        "WEP": -20
+      }
+    },
+    {
+      "tl": 81,
+      "name": "BioTech M.O.V.E.O.N. CPU",
+      "requirements": {
+        "STR": 3,
+        "CON": 3
+      },
+      "modifiers": {
+        "HLT": 18,
+        "M-C": 6,
+        "H-C": 6,
+        "TRA": 6,
+        "FOR": 8
+      }
+    },
+    {
+      "tl": 81,
+      "name": "BioTech Marine's CPU",
+      "requirements": {
+        "STR": 81
+      },
+      "modifiers": {
+        "STR": 5,
+        "CON": 5,
+        "HLT": 15,
+        "M-C": 5,
+        "H-C": 5,
+        "TRA": 5,
+        "FOR": 10
+      }
+    },
+    {
+      "tl": 81,
+      "name": "ProtoPharm Resistor Chip",
+      "requirements": {},
+      "modifiers": {
+        "FOR": 15,
+        "FIR": 15,
+        "ENR": 15,
+        "XRR": 15
+      }
+    },
+    {
+      "tl": 81,
+      "name": "T-Haven-CPU",
+      "requirements": {},
+      "modifiers": {
+        "REP": 10,
+        "REC": 10,
+        "RES": 10,
+        "CST": 10
+      },
+      "notes": "Fallen Angels Epic Reward"
+    },
+    {
+      "tl": 82,
+      "name": "Crahn PSI-Core CPU",
+      "requirements": {
+        "PSI": 82
+      },
+      "modifiers": {
+        "INT": 5,
+        "PSI": 5,
+        "PSU": 10,
+        "PPW": 10,
+        "APU": 5,
+        "PPU": 5,
+        "MST": 5
+      }
+    },
+    {
+      "tl": 83,
+      "name": "BioTech Special Force's CPU",
+      "requirements": {
+        "DEX": 83
+      },
+      "modifiers": {
+        "INT": 5,
+        "DEX": 5,
+        "HCK": 10,
+        "WEP": 10,
+        "P-C": 5,
+        "R-C": 5,
+        "T-C": 5
+      }
+    },
+    {
+      "tl": 84,
+      "name": "BioTech Special Science CPU",
+      "requirements": {
+        "INT": 84
+      },
+      "modifiers": {
+        "INT": 5,
+        "DEX": 5,
+        "CST": 10,
+        "IMP": 5,
+        "RES": 10,
+        "REP": 5,
+        "REC": 5
+      }
+    },
+    {
+      "tl": 115,
+      "name": "AREA MC5 Dimension Splitter",
+      "requirements": {
+        "PSI": 95
+      },
+      "modifiers": {
+        "INT": 5,
+        "PSI": 6,
+        "PSU": 10,
+        "PPW": 10,
+        "APU": 5,
+        "PPU": 5,
+        "MST": 5
+      }
+    },
+    {
+      "tl": 115,
+      "name": "AREA MC5 Hawking Chip",
+      "requirements": {
+        "INT": 95
+      },
+      "modifiers": {
+        "INT": 6,
+        "DEX": 5,
+        "CST": 10,
+        "IMP": 5,
+        "RES": 10,
+        "REP": 5,
+        "REC": 5
+      }
+    },
+    {
+      "tl": 115,
+      "name": "AREA MC5 Hercules CPU",
+      "requirements": {
+        "STR": 95
+      },
+      "modifiers": {
+        "STR": 6,
+        "CON": 5,
+        "HLT": 15,
+        "M-C": 5,
+        "H-C": 5,
+        "TRA": 5,
+        "FOR": 10
+      }
+    },
+    {
+      "tl": 115,
+      "name": "AREA MC5 Riggers Dream",
+      "requirements": {
+        "DEX": 100
+      },
+      "modifiers": {
+        "RCL": 15,
+        "WPW": 15,
+        "TRA": 8,
+        "DEX": 6,
+        "INT": 5
+      }
+    },
+    {
+      "tl": 115,
+      "name": "AREA MC5 Synaptic Accelerator",
+      "requirements": {
+        "DEX": 90
+      },
+      "modifiers": {
+        "INT": 5,
+        "DEX": 6,
+        "HCK": 10,
+        "WEP": 10,
+        "P-C": 5,
+        "R-C": 5,
+        "T-C": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEOSKILLER 2.0</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topfields">
+    <div class="field"><label for="charName">Name</label>
+      <input id="charName" value="New Character" autocomplete="off"></div>
+    <div class="field"><label for="charClass">Runner class</label>
+      <select id="charClass"></select></div>
+    <div class="field small"><label for="charLevel">Level</label>
+      <input id="charLevel" type="number" min="0" max="60" value="0"></div>
+    <button class="btn ghost" onclick="App.capCharacter()" title="Set level 60 and fill attributes by class priority">⌁ Cap character</button>
+  </div>
+  <div class="actions">
+    <button class="btn" onclick="App.save()">Save</button>
+    <button class="btn ghost" onclick="App.load()">Load</button>
+    <button class="btn ghost" onclick="App.share()">Share</button>
+    <button class="btn ghost" onclick="App.exportImage()">Export image</button>
+    <button class="btn ghost danger" onclick="App.reset()">Reset</button>
+  </div>
+  <div class="brand">NEOSKILLER&nbsp;2.0</div>
+</header>
+
+<main class="grid">
+  <section class="panel" aria-label="Attributes and skills">
+    <h2>Attributes &amp; skills</h2>
+    <div id="statContainer"></div>
+  </section>
+
+  <section class="panel" aria-label="Equipment">
+    <h2>Loadout</h2>
+    <div class="tabs" id="catTabs"></div>
+    <div id="equipBody"></div>
+  </section>
+
+  <section class="panel" aria-label="Item search">
+    <h2>Items</h2>
+    <div class="item-context" id="itemContext"></div>
+    <div class="search"><input id="itemSearch" placeholder="Search items…" autocomplete="off"></div>
+    <div class="results" id="results"></div>
+  </section>
+</main>
+
+<section class="panel resists-panel" aria-label="Resists">
+  <h2>Resists</h2>
+  <div class="legend" id="legend"></div>
+  <div id="resistChart"></div>
+</section>
+
+<div id="toast" role="status"></div>
+
+<script src="data.js"></script>
+<script src="items.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
