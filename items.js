@@ -16579,6 +16579,116 @@ const ITEMS = [
  },
  {
   "tl": 28,
+  "name": "BioTech Anti-Corrosive Headbone",
+  "type": "headbone",
+  "group": "Anti-Corrosive Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 28
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "por",
+    "value": 17
+   },
+   {
+    "shortName": "pcr",
+    "value": 10
+   }
+  ]
+ },
+ {
+  "tl": 33,
+  "name": "BioTech Anti-Corrosive Chest",
+  "type": "chestbone",
+  "group": "Anti-Corrosive Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 33
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "por",
+    "value": 10
+   },
+   {
+    "shortName": "end",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 25,
+  "name": "BioTech Anti-Corrosive Arm Enforcement",
+  "type": "armbone",
+  "group": "Anti-Corrosive Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 25
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "por",
+    "value": 9
+   },
+   {
+    "shortName": "m-c",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 31,
+  "name": "BioTech Anti-Corrosive Leg Enforcement",
+  "type": "legbone",
+  "group": "Anti-Corrosive Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 31
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "por",
+    "value": 10
+   },
+   {
+    "shortName": "atl",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 23,
+  "name": "BioTech Anti-Corrosive Foot Enforcement",
+  "type": "footbone",
+  "group": "Anti-Corrosive Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 23
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "por",
+    "value": 4
+   },
+   {
+    "shortName": "agl",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 28,
   "name": "BioTech Antigamma Headbone",
   "type": "headbone",
   "group": "Antigamma Bones",
@@ -16679,6 +16789,116 @@ const ITEMS = [
   "modifiers": [
    {
     "shortName": "xrr",
+    "value": 4
+   },
+   {
+    "shortName": "agl",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 28,
+  "name": "BioTech Heat Resistant Headbone",
+  "type": "headbone",
+  "group": "Heat Resistant Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 28
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "fir",
+    "value": 17
+   },
+   {
+    "shortName": "pcr",
+    "value": 10
+   }
+  ]
+ },
+ {
+  "tl": 33,
+  "name": "BioTech Heat Resistant Chest",
+  "type": "chestbone",
+  "group": "Heat Resistant Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 33
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "fir",
+    "value": 10
+   },
+   {
+    "shortName": "end",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 25,
+  "name": "BioTech Heat Resistant Arm Enforcement",
+  "type": "armbone",
+  "group": "Heat Resistant Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 25
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "fir",
+    "value": 9
+   },
+   {
+    "shortName": "m-c",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 31,
+  "name": "BioTech Heat Resistant Leg Enforcement",
+  "type": "legbone",
+  "group": "Heat Resistant Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 31
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "fir",
+    "value": 10
+   },
+   {
+    "shortName": "atl",
+    "value": 8
+   }
+  ]
+ },
+ {
+  "tl": 23,
+  "name": "BioTech Heat Resistant Foot Enforcement",
+  "type": "footbone",
+  "group": "Heat Resistant Bones",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 23
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "fir",
     "value": 4
    },
    {
@@ -16842,6 +17062,20 @@ const ITEMS = [
    }
   ],
   "notes": "Crystal Caves drop"
+ },
+ {
+  "tl": 0,
+  "name": "BioTech Law Enforcer",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+  ],
+  "modifiers": [
+   {
+    "shortName": "enforced law",
+    "value": 1
+   }
+  ]
  },
  {
   "tl": 4,
@@ -17172,6 +17406,36 @@ const ITEMS = [
   ]
  },
  {
+  "tl": 18,
+  "name": "BioTech Soldier CPU 1",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 18
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "int",
+    "value": -1
+   },
+   {
+    "shortName": "brt",
+    "value": -3
+   },
+   {
+    "shortName": "str",
+    "value": 1
+   },
+   {
+    "shortName": "h-c",
+    "value": 5
+   }
+  ]
+ },
+ {
   "tl": 19,
   "name": "BioTech Balanceadvancer 1",
   "type": "brain",
@@ -17224,10 +17488,32 @@ const ITEMS = [
    {
     "shortName": "cst",
     "value": 5
+   }
+  ]
+ },
+ {
+  "tl": 19,
+  "name": "BioTech Research Chip 1",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "int",
+    "value": 19
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "cst",
+    "value": -5
    },
    {
-    "shortName": "imp",
-    "value": 4
+    "shortName": "int",
+    "value": 1
+   },
+   {
+    "shortName": "res",
+    "value": 5
    }
   ]
  },
@@ -17884,6 +18170,36 @@ const ITEMS = [
   ]
  },
  {
+  "tl": 43,
+  "name": "BioTech Soldier CPU 2",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 43
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "int",
+    "value": -2
+   },
+   {
+    "shortName": "brt",
+    "value": -5
+   },
+   {
+    "shortName": "str",
+    "value": 3
+   },
+   {
+    "shortName": "h-c",
+    "value": 10
+   }
+  ]
+ },
+ {
   "tl": 46,
   "name": "BioTech Construction Chip 2",
   "type": "brain",
@@ -17906,10 +18222,32 @@ const ITEMS = [
    {
     "shortName": "cst",
     "value": 10
+   }
+  ]
+ },
+ {
+  "tl": 46,
+  "name": "BioTech Research Chip 2",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "int",
+    "value": 46
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "cst",
+    "value": -10
    },
    {
-    "shortName": "imp",
-    "value": 8
+    "shortName": "int",
+    "value": 3
+   },
+   {
+    "shortName": "res",
+    "value": 10
    }
   ]
  },
@@ -18690,6 +19028,36 @@ const ITEMS = [
   ]
  },
  {
+  "tl": 68,
+  "name": "BioTech Soldier CPU 3",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "str",
+    "value": 68
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "int",
+    "value": -3
+   },
+   {
+    "shortName": "brt",
+    "value": -8
+   },
+   {
+    "shortName": "str",
+    "value": 5
+   },
+   {
+    "shortName": "h-c",
+    "value": 15
+   }
+  ]
+ },
+ {
   "tl": 69,
   "name": "BioTech Neural-Advancement 3",
   "type": "brain",
@@ -18782,10 +19150,32 @@ const ITEMS = [
    {
     "shortName": "cst",
     "value": 15
+   }
+  ]
+ },
+ {
+  "tl": 74,
+  "name": "BioTech Research Chip 3",
+  "type": "brain",
+  "group": "Brain Chips",
+  "requirements": [
+   {
+    "shortName": "int",
+    "value": 74
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "cst",
+    "value": -15
    },
    {
-    "shortName": "imp",
-    "value": 12
+    "shortName": "int",
+    "value": 5
+   },
+   {
+    "shortName": "res",
+    "value": 15
    }
   ]
  },
@@ -20153,8 +20543,20 @@ const ITEMS = [
     "value": -1
    },
    {
+    "shortName": "agl",
+    "value": -5
+   },
+   {
     "shortName": "str",
     "value": 1
+   },
+   {
+    "shortName": "tra",
+    "value": 3
+   },
+   {
+    "shortName": "m-c",
+    "value": 3
    }
   ]
  },
@@ -20277,8 +20679,20 @@ const ITEMS = [
     "value": -2
    },
    {
+    "shortName": "agl",
+    "value": -8
+   },
+   {
     "shortName": "str",
     "value": 3
+   },
+   {
+    "shortName": "tra",
+    "value": 5
+   },
+   {
+    "shortName": "m-c",
+    "value": 5
    }
   ]
  },
@@ -20457,8 +20871,20 @@ const ITEMS = [
     "value": -3
    },
    {
+    "shortName": "agl",
+    "value": -10
+   },
+   {
     "shortName": "str",
     "value": 5
+   },
+   {
+    "shortName": "tra",
+    "value": 8
+   },
+   {
+    "shortName": "m-c",
+    "value": 8
    }
   ]
  },
@@ -20920,6 +21346,24 @@ const ITEMS = [
     "shortName": "end",
     "value": 15
    }
+  ]
+ },
+ {
+  "tl": 100,
+  "name": "Crahn Power Gauntlet",
+  "type": "glove",
+  "group": "Gloves",
+  "requirements": [
+   {
+    "shortName": "psi",
+    "value": 1
+   }
+  ],
+  "modifiers": [
+   {
+    "shortName": "psi abilities level",
+    "value": 1
+   },
   ]
  },
  {
