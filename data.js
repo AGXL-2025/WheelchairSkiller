@@ -87,16 +87,16 @@ const CONFIG = {
 const ZERO = { INT: 0, STR: 0, CON: 0, DEX: 0, PSI: 0 };
 const CLASSES = [
   { id: "pe",   name: "Private Eye", base: { ...ZERO }, bonusPool: 0,
-    mult: { INT: 0.8, STR: 0.8, CON: 0.8, DEX: 0.8, PSI: 0.8 },
+    mult: { INT: 0.9, STR: 0.9, CON: 0.9, DEX: 0.9, PSI: 0.9 },
     capPriority: ["DEX", "CON", "STR", "INT", "PSI"] },
   { id: "spy",  name: "Spy", base: { ...ZERO }, bonusPool: 0,
-    mult: { INT: 1.5, STR: 0.8, CON: 0.8, DEX: 1.5, PSI: 0.8 },
+    mult: { INT: 1.0, STR: 0.9, CON: 0.8, DEX: 1.0, PSI: 0.8 },
     capPriority: ["DEX", "INT", "CON", "STR", "PSI"] },
   { id: "tank", name: "Tank", base: { ...ZERO }, bonusPool: 0,
-    mult: { INT: 0.8, STR: 1.5, CON: 1.5, DEX: 0.8, PSI: 0.8 },
+    mult: { INT: 0.8, STR: 1.0, CON: 1.0, DEX: 0.9, PSI: 0.8 },
     capPriority: ["STR", "CON", "DEX", "INT", "PSI"] },
   { id: "monk", name: "Monk", base: { ...ZERO }, bonusPool: 0,
-    mult: { INT: 1.5, STR: 0.8, CON: 0.8, DEX: 0.8, PSI: 1.5 },
+    mult: { INT: 1.0, STR: 0.8, CON: 0.8, DEX: 0.9, PSI: 1.0 },
     capPriority: ["PSI", "INT", "CON", "DEX", "STR"] },
 ];
 
