@@ -155,10 +155,10 @@ const App = (function () {
         <div class="stat-head">
           <span class="stat-name">${sk}<span class="mult-badge">×${cls().mult[sk]}</span></span>
           <span class="ctrl">
-            <button class="mini" onclick="App.main('${sk}',-1)">−</button>
+            <button class="mini" onclick="App.main('${sk}',-1, event)">−</button>
             <input type="number" value="${state.main[sk]}" min="0"
                    onchange="App.mainSet('${sk}',this.value)">
-            <button class="mini" onclick="App.main('${sk}',1)">+</button>
+            <button class="mini" onclick="App.main('${sk}',1, event)">+</button>
             <span class="eff" title="base ${cls().base[sk]} + allocated${em !== mv ? " + items" : ""}">= ${em}</span>
           </span>
         </div>
@@ -173,10 +173,10 @@ const App = (function () {
           <span class="sub-name">${STAT_TREE[sk].subskills[sub]} <i>${sub.toUpperCase()}</i>${
             npc > 1 ? `<b class="tier" title="each additional point costs ${npc} pool">${npc}×</b>` : ""}</span>
           <span class="ctrl" title="pool spent: ${subCost(state.sub[sub])}">
-            <button class="mini" onclick="App.sub('${sub}',-1)">−</button>
+            <button class="mini" onclick="App.sub('${sub}',-1, event)">−</button>
             <input type="number" value="${state.sub[sub]}" min="0"
                    onchange="App.subSet('${sub}',this.value)">
-            <button class="mini" onclick="App.sub('${sub}',1)">+</button>
+            <button class="mini" onclick="App.sub('${sub}',1, event)">+</button>
             <span class="eff">→ ${eff}</span>
           </span></div>`;
       }
@@ -434,14 +434,22 @@ const App = (function () {
       renderAll();
     },
 
-    main(sk, d) { this.mainSet(sk, state.main[sk] + d); },
+    main(sk, d, e) {
+      if(e.ctrlKey) { d *= 100; }
+      else if(e.shiftKey) { d *= 10; }
+      this.mainSet(sk, state.main[sk] + d); 
+    },
     mainSet(sk, v) {
       v = Math.max(0, parseInt(v) || 0);
       v = Math.min(v, CONFIG.mainStatCap - cls().base[sk]);            // hard cap
       v = Math.min(v, state.main[sk] + mainRemaining());               // pool cap
       state.main[sk] = v; renderAll();
     },
-    sub(k, d) { this.subSet(k, state.sub[k] + d); },
+    sub(k, d, e) {      
+      if(e.ctrlKey) { d *= 165; }
+      else if(e.shiftKey) { d *= 10; }
+      this.subSet(k, state.sub[k] + d);
+    },
     subSet(k, v) {
       v = Math.max(0, parseInt(v) || 0);
       const sk = statKeyOfSub(k);
